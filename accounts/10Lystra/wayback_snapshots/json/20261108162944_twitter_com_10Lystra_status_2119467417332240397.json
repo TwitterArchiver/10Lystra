@@ -1,0 +1,241 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1692075579850563584",
+    "conversation_id": "2119289625428857170",
+    "created_at": "2026-11-08T16:29:44.000Z",
+    "display_text_range": [
+      9,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T17:29:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119467417332240397"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2105470749217800192",
+          "start": 0,
+          "username": "gscdrd3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119467417332240397",
+    "in_reply_to_user_id": "2105470749217800192",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119460509812740461",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@gscdrd3 想去吃好吃的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1692075579850563584",
+        "conversation_id": "2119289625428857170",
+        "created_at": "2026-11-08T16:29:44.000Z",
+        "display_text_range": [
+          9,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T17:29:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119467417332240397"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2105470749217800192",
+              "start": 0,
+              "username": "gscdrd3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119467417332240397",
+        "in_reply_to_user_id": "2105470749217800192",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119460509812740461",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@gscdrd3 想去吃好吃的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2105470749217800192",
+        "conversation_id": "2119289625428857170",
+        "created_at": "2026-11-08T16:02:17.000Z",
+        "display_text_range": [
+          10,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T17:02:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119460509812740461"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1692075579850563584",
+              "start": 0,
+              "username": "10Lystra"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119460509812740461",
+        "in_reply_to_user_id": "1692075579850563584",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 16,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119453599579177023",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@10Lystra 潮汕"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-17T07:27:26.000Z",
+        "description": "最爱的宝宝妈妈主人老婆猫猫玩偶🥰@dandelion6238 |妹妹@strf_9040c|好闺女@agteshdesu\n玖璋/Lystra she/her omni hrt2024.10.04",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 16,
+                "username": "dandelion6238"
+              },
+              {
+                "end": 45,
+                "start": 34,
+                "username": "strf_9040c"
+              },
+              {
+                "end": 60,
+                "start": 49,
+                "username": "agteshdesu"
+              }
+            ]
+          }
+        },
+        "id": "1692075579850563584",
+        "is_identity_verified": false,
+        "location": "你醒来就彻底忘掉的那个梦里",
+        "most_recent_tweet_id": "2119467417332240397",
+        "name": "璋🏳️‍⚧️",
+        "pinned_tweet_id": "1921501230049677322",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1692075579850563584/1698142604",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060274602710855685/jxZxOqFv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 879,
+          "following_count": 1197,
+          "like_count": 3026,
+          "listed_count": 4,
+          "media_count": 404,
+          "tweet_count": 11834
+        },
+        "url": "",
+        "username": "10Lystra",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-01T01:33:04.000Z",
+        "description": "来自河南驻马店，喜欢bbc戴锁和做题，幻想找个黑爹牛走自己对象，雷：跨性别同性恋支黑反贼目田腊左粉红蜘蛛黑人皇汉回民，几乎是处男  不是mtf",
+        "id": "2105470749217800192",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119467206933356730",
+        "name": "网调且骚爹",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2105470749217800192/1790818590",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117167669103509506/lWfFGaXH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 641,
+          "following_count": 617,
+          "like_count": 590,
+          "listed_count": 1,
+          "media_count": 83,
+          "tweet_count": 662
+        },
+        "url": "",
+        "username": "gscdrd3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

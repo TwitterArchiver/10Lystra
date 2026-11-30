@@ -1,0 +1,329 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1692075579850563584",
+    "conversation_id": "2126257692117443003",
+    "created_at": "2026-11-27T15:27:38.000Z",
+    "display_text_range": [
+      29,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T16:27:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126337156667121761"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2113284221477519360",
+          "start": 0,
+          "username": "MapleSugar1980"
+        },
+        {
+          "end": 28,
+          "id": "2087956867591069696",
+          "start": 16,
+          "username": "qiuqiansuoo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126337156667121761",
+    "in_reply_to_user_id": "2113284221477519360",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126257692117443003",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@MapleSugar1980 @qiuqiansuoo 节哀"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3399,
+        "media_key": "3_2126257685146505216",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYH8GWgaEAAJwtP.jpg",
+        "width": 1047
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1692075579850563584",
+        "conversation_id": "2126257692117443003",
+        "created_at": "2026-11-27T15:27:38.000Z",
+        "display_text_range": [
+          29,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T16:27:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126337156667121761"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2113284221477519360",
+              "start": 0,
+              "username": "MapleSugar1980"
+            },
+            {
+              "end": 28,
+              "id": "2087956867591069696",
+              "start": 16,
+              "username": "qiuqiansuoo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126337156667121761",
+        "in_reply_to_user_id": "2113284221477519360",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126257692117443003",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MapleSugar1980 @qiuqiansuoo 节哀"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126257685146505216"
+          ]
+        },
+        "author_id": "2113284221477519360",
+        "conversation_id": "2126257692117443003",
+        "created_at": "2026-11-27T10:11:52.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T11:11:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126257692117443003"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 20,
+              "id": "2087956867591069696",
+              "start": 8,
+              "username": "qiuqiansuoo"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/TS4J7c2xtO",
+              "end": 44,
+              "expanded_url": "https://x.com/MapleSugar1980/status/2126257692117443003/photo/1",
+              "media_key": "3_2126257685146505216",
+              "start": 21,
+              "url": "https://t.co/TS4J7c2xtO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126257692117443003",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126257685146505216"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 2931,
+          "like_count": 54,
+          "quote_count": 3,
+          "reply_count": 16,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "咱最爱的妹妹死了@qiuqiansuoo https://t.co/TS4J7c2xtO"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-17T07:27:26.000Z",
+        "description": "最爱的宝宝妈妈主人老婆猫猫玩偶🥰@dandelion6238 \n好闺女@agteshdesu\n玖璋/Lystra she/her omni",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 16,
+                "username": "dandelion6238"
+              },
+              {
+                "end": 46,
+                "start": 35,
+                "username": "agteshdesu"
+              }
+            ]
+          }
+        },
+        "id": "1692075579850563584",
+        "is_identity_verified": false,
+        "location": "你醒来就彻底忘掉的那个梦里",
+        "most_recent_tweet_id": "2126337156667121761",
+        "name": "璋🏳️‍⚧️",
+        "pinned_tweet_id": "1921501230049677322",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1692075579850563584/1698142604",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060274602710855685/jxZxOqFv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 917,
+          "following_count": 1217,
+          "like_count": 3202,
+          "listed_count": 5,
+          "media_count": 411,
+          "tweet_count": 12456
+        },
+        "url": "",
+        "username": "10Lystra",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-22T15:01:03.000Z",
+        "description": "这里是枫糖MapleSugar🍥🏳️‍⚧️喵～\n一个出生于2009年04月16日的进入到错误身体里的女孩子喵\n咱喜欢听很多种类型的音乐，喜欢养很多种类型的植物，还喜欢Undertale&AUs\nQQ:3783134292\n希望能与大家和睦共处呀\n最好的妹妹:@qiuqiansuoo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 141,
+                "start": 129,
+                "username": "qiuqiansuoo"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/Magkyusejinki",
+                "end": 23,
+                "expanded_url": "http://t.me/Magkyusejinki",
+                "start": 0,
+                "url": "https://t.co/JNNro12blJ"
+              }
+            ]
+          }
+        },
+        "id": "2113284221477519360",
+        "is_identity_verified": false,
+        "location": "索科特拉岛",
+        "most_recent_tweet_id": "2126335447425241307",
+        "name": "枫糖MapleSugar🍥🏳️‍⚧️(3.0)",
+        "pinned_tweet_id": "2119377137375535337",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2113284221477519360/1792681583",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118060830491295744/4YkubWPm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 873,
+          "following_count": 587,
+          "like_count": 8074,
+          "listed_count": 2,
+          "media_count": 43,
+          "tweet_count": 1205
+        },
+        "url": "https://t.co/JNNro12blJ",
+        "username": "MapleSugar1980",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-13T17:40:48.000Z",
+        "description": "最好的姐姐喵\n@MapleSugar1980",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 22,
+                "start": 7,
+                "username": "MapleSugar1980"
+              }
+            ]
+          }
+        },
+        "id": "2087956867591069696",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126026288498667714",
+        "name": "雪儿酱🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2087956867591069696/1794479892",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120654125713195008/zEO68yST_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 137,
+          "following_count": 118,
+          "like_count": 276,
+          "listed_count": 4,
+          "media_count": 3,
+          "tweet_count": 278
+        },
+        "url": "",
+        "username": "qiuqiansuoo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

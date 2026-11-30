@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1692075579850563584",
+    "conversation_id": "2125425437056913915",
+    "created_at": "2026-11-25T03:28:28.000Z",
+    "display_text_range": [
+      9,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T04:28:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125431395791319261"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2105470749217800192",
+          "start": 0,
+          "username": "gscdrd3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125431395791319261",
+    "in_reply_to_user_id": "2105470749217800192",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125425437056913915",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@gscdrd3 辩证法被各位吃掉了吗？"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1692075579850563584",
+        "conversation_id": "2125425437056913915",
+        "created_at": "2026-11-25T03:28:28.000Z",
+        "display_text_range": [
+          9,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T04:28:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125431395791319261"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2105470749217800192",
+              "start": 0,
+              "username": "gscdrd3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125431395791319261",
+        "in_reply_to_user_id": "2105470749217800192",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125425437056913915",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@gscdrd3 辩证法被各位吃掉了吗？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2105470749217800192",
+        "conversation_id": "2125425437056913915",
+        "created_at": "2026-11-25T03:04:47.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T04:04:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125425437056913915"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/ppg60802630/st…",
+              "end": 53,
+              "expanded_url": "https://twitter.com/ppg60802630/status/2125251450179891321",
+              "start": 30,
+              "url": "https://t.co/irO1MYPTjI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125425437056913915",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 91,
+          "like_count": 10,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125251450179891321",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "支言支语大家看不懂我翻译下，只要和主旋律不一样的就都是白左 https://t.co/irO1MYPTjI"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-17T07:27:26.000Z",
+        "description": "最爱的宝宝妈妈主人老婆猫猫玩偶🥰@dandelion6238 \n好闺女@agteshdesu\n玖璋/Lystra she/her omni",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 16,
+                "username": "dandelion6238"
+              },
+              {
+                "end": 46,
+                "start": 35,
+                "username": "agteshdesu"
+              }
+            ]
+          }
+        },
+        "id": "1692075579850563584",
+        "is_identity_verified": false,
+        "location": "你醒来就彻底忘掉的那个梦里",
+        "most_recent_tweet_id": "2125431395791319261",
+        "name": "璋🏳️‍⚧️",
+        "pinned_tweet_id": "1921501230049677322",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1692075579850563584/1698142604",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060274602710855685/jxZxOqFv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 897,
+          "following_count": 1212,
+          "like_count": 3155,
+          "listed_count": 5,
+          "media_count": 410,
+          "tweet_count": 12265
+        },
+        "url": "",
+        "username": "10Lystra",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-01T01:33:04.000Z",
+        "description": "he/she/they 任何代词 @dual_runplex",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 17,
+                "username": "dual_runplex"
+              }
+            ]
+          }
+        },
+        "id": "2105470749217800192",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125425904394641770",
+        "name": "网调且骚爹（备孕中）",
+        "pinned_tweet_id": "2124736036312055984",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2105470749217800192/1790818590",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124421760624054273/XrdLDkto_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1356,
+          "following_count": 1146,
+          "like_count": 1240,
+          "listed_count": 4,
+          "media_count": 192,
+          "tweet_count": 1742
+        },
+        "url": "",
+        "username": "gscdrd3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

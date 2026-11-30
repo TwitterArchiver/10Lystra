@@ -1,0 +1,372 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1692075579850563584",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Global conversation about threats of terrorism, response of governments, and national security  ",
+          "id": "847543836330958848",
+          "name": "Global security & terrorism"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Political issues",
+          "id": "900740740468191232",
+          "name": "Political issues"
+        }
+      }
+    ],
+    "conversation_id": "2119297269614690542",
+    "created_at": "2026-11-08T13:46:06.000Z",
+    "display_text_range": [
+      28,
+      165
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T14:46:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119426234870288691"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2110430417689985024",
+          "start": 0,
+          "username": "Luz509Luz"
+        },
+        {
+          "end": 27,
+          "id": "1869328827366989824",
+          "start": 11,
+          "username": "Scarlet09432888"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119426234870288691",
+    "in_reply_to_user_id": "2110430417689985024",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119424710647730468",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Luz509Luz @Scarlet09432888 对，所以我也觉得偷拍或者其他侵犯他人隐私的行为不应该简单的由生理结构决定。这种隐患的确存在，但是不能把作恶简单的归结于某类人群的行为。为什么厕所作为解决排泄需求的场所却会和隐私泄露的隐患挂钩呢？我们应该更多的去问责场所安全负责的有关部门和思考怎么优化公厕的安全保障才是最优解"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1692075579850563584",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Global conversation about threats of terrorism, response of governments, and national security  ",
+              "id": "847543836330958848",
+              "name": "Global security & terrorism"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Political issues",
+              "id": "900740740468191232",
+              "name": "Political issues"
+            }
+          }
+        ],
+        "conversation_id": "2119297269614690542",
+        "created_at": "2026-11-08T13:46:06.000Z",
+        "display_text_range": [
+          28,
+          165
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T14:46:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119426234870288691"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2110430417689985024",
+              "start": 0,
+              "username": "Luz509Luz"
+            },
+            {
+              "end": 27,
+              "id": "1869328827366989824",
+              "start": 11,
+              "username": "Scarlet09432888"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119426234870288691",
+        "in_reply_to_user_id": "2110430417689985024",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119424710647730468",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Luz509Luz @Scarlet09432888 对，所以我也觉得偷拍或者其他侵犯他人隐私的行为不应该简单的由生理结构决定。这种隐患的确存在，但是不能把作恶简单的归结于某类人群的行为。为什么厕所作为解决排泄需求的场所却会和隐私泄露的隐患挂钩呢？我们应该更多的去问责场所安全负责的有关部门和思考怎么优化公厕的安全保障才是最优解"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2110430417689985024",
+        "conversation_id": "2119297269614690542",
+        "created_at": "2026-11-08T13:40:02.000Z",
+        "display_text_range": [
+          27,
+          149
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T14:40:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119424710647730468"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1692075579850563584",
+              "start": 0,
+              "username": "10Lystra"
+            },
+            {
+              "end": 26,
+              "id": "1869328827366989824",
+              "start": 10,
+              "username": "Scarlet09432888"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119424710647730468",
+        "in_reply_to_user_id": "2110430417689985024",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119422702259667086",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@10Lystra @Scarlet09432888 但是意识是可以改变的呀。作恶这一点上我从来认为善恶其实是不分性别的，我高中的时候还说过我相信世界上有好男孩但是开学第一周我就和班上六个男生吵过架因为他们开班主任的黄腔。到现在我依然向往恋爱相信会有好男孩但也不妨碍我扫射顺男认为国男素质普遍很低。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-17T07:27:26.000Z",
+        "description": "最爱的宝宝妈妈主人老婆猫猫玩偶🥰@dandelion6238 |妹妹@strf_9040c|好闺女@agteshdesu\n玖璋/Lystra she/her omni hrt2024.10.04",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 16,
+                "username": "dandelion6238"
+              },
+              {
+                "end": 45,
+                "start": 34,
+                "username": "strf_9040c"
+              },
+              {
+                "end": 60,
+                "start": 49,
+                "username": "agteshdesu"
+              }
+            ]
+          }
+        },
+        "id": "1692075579850563584",
+        "is_identity_verified": false,
+        "location": "你醒来就彻底忘掉的那个梦里",
+        "most_recent_tweet_id": "2119426234870288691",
+        "name": "璋🏳️‍⚧️",
+        "pinned_tweet_id": "1921501230049677322",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1692075579850563584/1698142604",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060274602710855685/jxZxOqFv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 878,
+          "following_count": 1195,
+          "like_count": 3025,
+          "listed_count": 4,
+          "media_count": 404,
+          "tweet_count": 11824
+        },
+        "url": "",
+        "username": "10Lystra",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-14T18:01:08.000Z",
+        "description": "这里什么也没有。",
+        "id": "2110430417689985024",
+        "is_identity_verified": false,
+        "location": "404 not found",
+        "most_recent_tweet_id": "2119424710647730468",
+        "name": "隔在我們之间的 種種",
+        "pinned_tweet_id": "2114099985771839963",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2110430417689985024/1792002220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110430966392987648/Kd7w2ZoV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3,
+          "following_count": 14,
+          "like_count": 698,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 313
+        },
+        "url": "",
+        "username": "Luz509Luz",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-18T10:28:36.000Z",
+        "description": "mtf/喜欢可爱的事物/喜欢 @l5XJqU6OzL52531 喵！",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 15,
+                "username": "l5XJqU6OzL52531"
+              }
+            ]
+          }
+        },
+        "id": "1869328827366989824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119372790923190579",
+        "name": "Scarlet☆",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1869329133886636032/BJlip1wQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 23,
+          "following_count": 100,
+          "like_count": 443,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 75
+        },
+        "url": "",
+        "username": "Scarlet09432888",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

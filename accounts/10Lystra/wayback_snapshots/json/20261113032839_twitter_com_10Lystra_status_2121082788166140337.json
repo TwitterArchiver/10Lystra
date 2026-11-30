@@ -1,0 +1,284 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1692075579850563584",
+    "conversation_id": "2120971272360443988",
+    "created_at": "2026-11-13T03:28:39.000Z",
+    "display_text_range": [
+      11,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T04:28:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121082788166140337"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1084840616020721669",
+          "start": 0,
+          "username": "ISSACOFSZ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121082788166140337",
+    "in_reply_to_user_id": "1084840616020721669",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120971272360443988",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ISSACOFSZ 可惜没钱去"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2120971257961402368",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW80HymaUAArSIa.jpg",
+        "width": 945
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1692075579850563584",
+        "conversation_id": "2120971272360443988",
+        "created_at": "2026-11-13T03:28:39.000Z",
+        "display_text_range": [
+          11,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T04:28:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121082788166140337"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1084840616020721669",
+              "start": 0,
+              "username": "ISSACOFSZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121082788166140337",
+        "in_reply_to_user_id": "1084840616020721669",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120971272360443988",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ISSACOFSZ 可惜没钱去"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120971257961402368"
+          ]
+        },
+        "author_id": "1084840616020721669",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2120971272360443988",
+        "created_at": "2026-11-12T20:05:31.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T21:05:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120971272360443988"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Vmedx0R1QI",
+              "end": 27,
+              "expanded_url": "https://x.com/ISSACOFSZ/status/2120971272360443988/photo/1",
+              "media_key": "3_2120971257961402368",
+              "start": 4,
+              "url": "https://t.co/Vmedx0R1QI"
+            },
+            {
+              "display_url": "x.com/amber_medusozo…",
+              "end": 51,
+              "expanded_url": "https://twitter.com/amber_medusozoa/status/2120959695993119205",
+              "start": 28,
+              "url": "https://t.co/y12CUXnm0r"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120971272360443988",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2120971257961402368"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 277,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120959695993119205",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "素真的 https://t.co/Vmedx0R1QI https://t.co/y12CUXnm0r"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-17T07:27:26.000Z",
+        "description": "最爱的宝宝妈妈主人老婆猫猫玩偶🥰@dandelion6238 |妹妹@strf_9040c|好闺女@agteshdesu\n玖璋/Lystra she/her omni hrt2024.10.04",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 16,
+                "username": "dandelion6238"
+              },
+              {
+                "end": 45,
+                "start": 34,
+                "username": "strf_9040c"
+              },
+              {
+                "end": 60,
+                "start": 49,
+                "username": "agteshdesu"
+              }
+            ]
+          }
+        },
+        "id": "1692075579850563584",
+        "is_identity_verified": false,
+        "location": "你醒来就彻底忘掉的那个梦里",
+        "most_recent_tweet_id": "2121082788166140337",
+        "name": "璋🏳️‍⚧️",
+        "pinned_tweet_id": "1921501230049677322",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1692075579850563584/1698142604",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060274602710855685/jxZxOqFv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 882,
+          "following_count": 1198,
+          "like_count": 3043,
+          "listed_count": 5,
+          "media_count": 407,
+          "tweet_count": 11932
+        },
+        "url": "",
+        "username": "10Lystra",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-01-14T15:52:13.000Z",
+        "description": "🏳️‍⚧️🇵🇸🏳️‍🌈✌️🙄✌️｜男娘 跨女 酷儿｜ 178/64kg ｜ Media Studies | 아이브粉丝 | 我要塑形 我要学化妆… ｜原id：Agathḗ tôn Sodómōn",
+        "id": "1084840616020721669",
+        "is_identity_verified": false,
+        "location": "Rapture City",
+        "most_recent_tweet_id": "2120999002753958007",
+        "name": "所多玛的良家女子",
+        "pinned_tweet_id": "2112529554397081956",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1084840616020721669/1794419474",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120634308390273024/0OMEVtXY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 225,
+          "following_count": 894,
+          "like_count": 736,
+          "listed_count": 0,
+          "media_count": 18,
+          "tweet_count": 340
+        },
+        "url": "",
+        "username": "ISSACOFSZ",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

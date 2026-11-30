@@ -1,0 +1,577 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1692075579850563584",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Television shows from around the world",
+          "id": "3",
+          "name": "TV Shows"
+        },
+        "entity": {
+          "description": "Action from English Premier League Soccer matches.",
+          "id": "10000277815",
+          "name": "English Premier League Soccer"
+        }
+      },
+      {
+        "domain": {
+          "description": "Television shows from around the world",
+          "id": "3",
+          "name": "TV Shows"
+        },
+        "entity": {
+          "description": "Live football coverage of a match from the Premier League.",
+          "id": "10027427957",
+          "name": "Barclays Premier League Football"
+        }
+      },
+      {
+        "domain": {
+          "description": "Television shows from around the world",
+          "id": "3",
+          "name": "TV Shows"
+        },
+        "entity": {
+          "id": "10029304591",
+          "name": "Barclays Premier League Soccer"
+        }
+      }
+    ],
+    "conversation_id": "2126985320092872952",
+    "created_at": "2026-11-29T10:23:12.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T11:23:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126985320092872952"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/manutd/status/…",
+          "end": 28,
+          "expanded_url": "https://twitter.com/manutd/status/2126617102433800508",
+          "start": 5,
+          "url": "https://t.co/r0cZoxB5zQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126985320092872952",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126617102433800508",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "何意味呢 https://t.co/r0cZoxB5zQ"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1692075579850563584",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "description": "Action from English Premier League Soccer matches.",
+              "id": "10000277815",
+              "name": "English Premier League Soccer"
+            }
+          },
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "description": "Live football coverage of a match from the Premier League.",
+              "id": "10027427957",
+              "name": "Barclays Premier League Football"
+            }
+          },
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10029304591",
+              "name": "Barclays Premier League Soccer"
+            }
+          }
+        ],
+        "conversation_id": "2126985320092872952",
+        "created_at": "2026-11-29T10:23:12.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T11:23:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126985320092872952"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/manutd/status/…",
+              "end": 28,
+              "expanded_url": "https://twitter.com/manutd/status/2126617102433800508",
+              "start": 5,
+              "url": "https://t.co/r0cZoxB5zQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126985320092872952",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126617102433800508",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "何意味呢 https://t.co/r0cZoxB5zQ"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "558797310",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "description": "Action from English Premier League Soccer matches.",
+              "id": "10000277815",
+              "name": "English Premier League Soccer"
+            }
+          },
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "description": "Live football coverage of a match from the Premier League.",
+              "id": "10027427957",
+              "name": "Barclays Premier League Football"
+            }
+          },
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10029304591",
+              "name": "Barclays Premier League Soccer"
+            }
+          },
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10053653751",
+              "name": "Premier League"
+            }
+          },
+          {
+            "domain": {
+              "id": "6",
+              "name": "Sports Event"
+            },
+            "entity": {
+              "id": "2067968463423799296",
+              "name": "Manchester United vs Brentford FC"
+            }
+          },
+          {
+            "domain": {
+              "description": "Types of sports, like soccer and basketball",
+              "id": "11",
+              "name": "Sport"
+            },
+            "entity": {
+              "id": "733756536430809088",
+              "name": "Soccer"
+            }
+          },
+          {
+            "domain": {
+              "description": "",
+              "id": "26",
+              "name": "Sports League"
+            },
+            "entity": {
+              "id": "733756526872006656",
+              "name": "Premier League"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "2067968463423799296",
+              "name": "Manchester United vs Brentford FC"
+            }
+          },
+          {
+            "domain": {
+              "description": "Sports Event specific to Soccer matches",
+              "id": "43",
+              "name": "Soccer Match"
+            },
+            "entity": {
+              "id": "2067968463423799296",
+              "name": "Manchester United vs Brentford FC"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to sports nutrition, athletic apparel, sports apps, fitness venues",
+              "id": "1557697289971322880",
+              "name": "Sports & Fitness Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "733756526872006656",
+              "name": "Premier League"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "733756536430809088",
+              "name": "Soccer"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Sports",
+              "id": "847900493514891265",
+              "name": "Sports"
+            }
+          },
+          {
+            "domain": {
+              "description": "A sports team organization, like Arsenal and the Boston Celtics",
+              "id": "12",
+              "name": "Sports Team"
+            },
+            "entity": {
+              "id": "731226183572934657",
+              "name": "Manchester United"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "731226183572934657",
+              "name": "Manchester United"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "733756536430809088",
+              "name": "Soccer"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Sports",
+              "id": "847900493514891265",
+              "name": "Sports"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "733756526872006656",
+              "name": "Premier League"
+            }
+          },
+          {
+            "domain": {
+              "id": "6",
+              "name": "Sports Event"
+            },
+            "entity": {
+              "id": "2067968463423799296",
+              "name": "Manchester United vs Brentford FC"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "The winger, who played on international duty with England at EURO 2020, will undergo his medical at Carrington on Tuesday, according to The Daily Mail. Borussia Dortmund and Man Utd have reportedly agreed on a deal to sign Sancho for €85m (£73.1m, $100.7m).",
+              "id": "1404397360055152649",
+              "name": "Jadon Sancho to undergo medical ahead of completing Man Utd transfer"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "Ole Gunnar Solskjaer has left Manchester United as manager after the club’s 4-1 loss at Watford, a club statement said on Sunday. Solskjaer replaced Jose Mourinho as United boss, initially on a temporary basis, in December 2018 and presided over 168 games. During that time United spent £376 million on new players, according to The Independent, and finished 6th, 3rd and 2nd in the Premier League. But defeat in the final of the 2021 Europa League was the closest they came to lifting a trophy under his watch. Michael Carrick will serve as United’s interim manager until a full-time appointment is announced, the club has said. Keep it here for all the reactions and further developments.",
+              "id": "1453002108651782144",
+              "name": "Ole Gunnar Solskjaer departs as Manchester United manager"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "2067968463423799296",
+              "name": "Manchester United vs Brentford FC"
+            }
+          },
+          {
+            "domain": {
+              "description": "Sports Event specific to Soccer matches",
+              "id": "43",
+              "name": "Soccer Match"
+            },
+            "entity": {
+              "id": "2067968463423799296",
+              "name": "Manchester United vs Brentford FC"
+            }
+          }
+        ],
+        "conversation_id": "2126617102433800508",
+        "created_at": "2026-11-28T10:00:02.000Z",
+        "display_text_range": [
+          0,
+          273
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T11:00:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126617102433800508"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 32,
+              "id": "343627165",
+              "start": 18,
+              "username": "premierleague"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126617102433800508",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3779,
+          "impression_count": 3851433,
+          "like_count": 30870,
+          "quote_count": 5863,
+          "reply_count": 3249,
+          "retweet_count": 3864
+        },
+        "reply_settings": "everyone",
+        "text": "We are supporting @PremierLeague's Together Against Suicide campaign, encouraging people to talk and know where to turn when they need help.\n\nStarting today, fans can check-in at our space at Old Trafford where they can have a chat or get more info about receiving support."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-17T07:27:26.000Z",
+        "description": "最爱的宝宝妈妈主人老婆猫猫玩偶🥰@dandelion6238 \n好闺女@agteshdesu\n玖璋/Lystra she/her omni",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 16,
+                "username": "dandelion6238"
+              },
+              {
+                "end": 46,
+                "start": 35,
+                "username": "agteshdesu"
+              }
+            ]
+          }
+        },
+        "id": "1692075579850563584",
+        "is_identity_verified": false,
+        "location": "你醒来就彻底忘掉的那个梦里",
+        "most_recent_tweet_id": "2126985320092872952",
+        "name": "璋🏳️‍⚧️",
+        "pinned_tweet_id": "1921501230049677322",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1692075579850563584/1698142604",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060274602710855685/jxZxOqFv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 920,
+          "following_count": 1221,
+          "like_count": 3271,
+          "listed_count": 5,
+          "media_count": 414,
+          "tweet_count": 12558
+        },
+        "url": "",
+        "username": "10Lystra",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-04-20T15:17:43.000Z",
+        "description": "Hated. Adored. Never Ignored.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/manutd",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/manutd",
+                "start": 0,
+                "url": "https://t.co/NzdPQwZthp"
+              }
+            ]
+          }
+        },
+        "id": "558797310",
+        "is_identity_verified": false,
+        "location": "The Theatre of Dreams ❤️",
+        "most_recent_tweet_id": "2126980739367313632",
+        "name": "Manchester United",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/558797310/1795878683",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121219812021977088/Bs9k7-xc_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 38151777,
+          "following_count": 127,
+          "like_count": 6908,
+          "listed_count": 28661,
+          "media_count": 51594,
+          "tweet_count": 103762
+        },
+        "url": "https://t.co/NzdPQwZthp",
+        "username": "ManUtd",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

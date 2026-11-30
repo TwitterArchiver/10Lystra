@@ -1,0 +1,295 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1692075579850563584",
+    "conversation_id": "2125367574913544533",
+    "created_at": "2026-11-25T02:35:47.000Z",
+    "display_text_range": [
+      30,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T03:35:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125418140230385995"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1311608169269923841",
+          "start": 0,
+          "username": "kemonomimiqwq"
+        },
+        {
+          "end": 29,
+          "id": "1662058783215087617",
+          "start": 15,
+          "username": "HacchiTheMaid"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125418140230385995",
+    "in_reply_to_user_id": "1311608169269923841",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125417154371895675",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@kemonomimiqwq @HacchiTheMaid 我吃吃吃"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1692075579850563584",
+        "conversation_id": "2125367574913544533",
+        "created_at": "2026-11-25T02:35:47.000Z",
+        "display_text_range": [
+          30,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T03:35:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125418140230385995"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1311608169269923841",
+              "start": 0,
+              "username": "kemonomimiqwq"
+            },
+            {
+              "end": 29,
+              "id": "1662058783215087617",
+              "start": 15,
+              "username": "HacchiTheMaid"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125418140230385995",
+        "in_reply_to_user_id": "1311608169269923841",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125417154371895675",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kemonomimiqwq @HacchiTheMaid 我吃吃吃"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1311608169269923841",
+        "conversation_id": "2125367574913544533",
+        "created_at": "2026-11-25T02:31:52.000Z",
+        "display_text_range": [
+          25,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T03:31:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125417154371895675"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1692075579850563584",
+              "start": 0,
+              "username": "10Lystra"
+            },
+            {
+              "end": 24,
+              "id": "1662058783215087617",
+              "start": 10,
+              "username": "HacchiTheMaid"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125417154371895675",
+        "in_reply_to_user_id": "1692075579850563584",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125399655039299606",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@10Lystra @HacchiTheMaid 情绪化饮食）"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-17T07:27:26.000Z",
+        "description": "最爱的宝宝妈妈主人老婆猫猫玩偶🥰@dandelion6238 \n好闺女@agteshdesu\n玖璋/Lystra she/her omni",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 16,
+                "username": "dandelion6238"
+              },
+              {
+                "end": 46,
+                "start": 35,
+                "username": "agteshdesu"
+              }
+            ]
+          }
+        },
+        "id": "1692075579850563584",
+        "is_identity_verified": false,
+        "location": "你醒来就彻底忘掉的那个梦里",
+        "most_recent_tweet_id": "2125418140230385995",
+        "name": "璋🏳️‍⚧️",
+        "pinned_tweet_id": "1921501230049677322",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1692075579850563584/1698142604",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060274602710855685/jxZxOqFv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 897,
+          "following_count": 1212,
+          "like_count": 3152,
+          "listed_count": 5,
+          "media_count": 410,
+          "tweet_count": 12260
+        },
+        "url": "",
+        "username": "10Lystra",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-10-01T10:05:45.000Z",
+        "description": "希望和善良的大家成为很好的朋友呢\n咱好朋友的中转站https://t.co/eu1aeqaEnw",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "keda8.ai/kemomimi",
+                "end": 48,
+                "expanded_url": "http://keda8.ai/kemomimi",
+                "start": 25,
+                "url": "https://t.co/eu1aeqaEnw"
+              }
+            ]
+          }
+        },
+        "id": "1311608169269923841",
+        "is_identity_verified": false,
+        "location": "Taiwan",
+        "most_recent_tweet_id": "2125417659248627805",
+        "name": "神乐坂素桐🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2119343207284605329",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1311608169269923841/1740553468",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2050591608375300096/rN9OcqFJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8267,
+          "following_count": 878,
+          "like_count": 2366,
+          "listed_count": 10,
+          "media_count": 117,
+          "tweet_count": 1451
+        },
+        "url": "",
+        "username": "kemonomimiqwq",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-05-26T11:31:22.000Z",
+        "description": "终其永怀，又窘阴雨。\n含糖男娘，🚪66",
+        "id": "1662058783215087617",
+        "is_identity_verified": false,
+        "location": "斯洛文尼亚",
+        "most_recent_tweet_id": "2125393344574652923",
+        "name": "Hacchi",
+        "pinned_tweet_id": "2067962231330066858",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1662058783215087617/1702940079",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1937052623523168256/NWtxx8z__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13736,
+          "following_count": 2100,
+          "like_count": 52496,
+          "listed_count": 47,
+          "media_count": 1522,
+          "tweet_count": 39227
+        },
+        "url": "",
+        "username": "HacchiTheMaid",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

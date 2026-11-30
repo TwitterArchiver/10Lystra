@@ -1,0 +1,345 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1692075579850563584",
+    "conversation_id": "2125664171161530566",
+    "created_at": "2026-11-26T13:10:06.000Z",
+    "display_text_range": [
+      17,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T14:10:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125940158289891784"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2105443815955873792",
+          "start": 0,
+          "username": "punkricksanchez"
+        },
+        {
+          "end": 31,
+          "id": "1739437517772926976",
+          "start": 17,
+          "username": "Dandelion6238"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125940158289891784",
+    "in_reply_to_user_id": "2105443815955873792",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125664171161530566",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@punkricksanchez @Dandelion6238 你"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 11366,
+        "height": 324,
+        "media_key": "13_2125664128807186432",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2125664128807186432/img/cRbp3K-kAabTYSsi.jpg",
+        "public_metrics": {
+          "view_count": 642706
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125664128807186432/vid/avc1/480x270/VsP4JhNX_C1q_wJs.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125664128807186432/vid/avc1/576x324/WTVkUqtneMcQdBzM.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2125664128807186432/pl/zPJLh7pfQD-ynV00.m3u8"
+          }
+        ],
+        "width": 576
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1692075579850563584",
+        "conversation_id": "2125664171161530566",
+        "created_at": "2026-11-26T13:10:06.000Z",
+        "display_text_range": [
+          17,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T14:10:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125940158289891784"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2105443815955873792",
+              "start": 0,
+              "username": "punkricksanchez"
+            },
+            {
+              "end": 31,
+              "id": "1739437517772926976",
+              "start": 17,
+              "username": "Dandelion6238"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125940158289891784",
+        "in_reply_to_user_id": "2105443815955873792",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125664171161530566",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@punkricksanchez @Dandelion6238 你"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2125664128807186432"
+          ]
+        },
+        "author_id": "2105443815955873792",
+        "conversation_id": "2125664171161530566",
+        "created_at": "2026-11-25T18:53:25.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T19:53:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125664171161530566"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/gPmyz98Hmi",
+              "end": 32,
+              "expanded_url": "https://x.com/punkricksanchez/status/2125664171161530566/video/1",
+              "media_key": "13_2125664128807186432",
+              "start": 9,
+              "url": "https://t.co/gPmyz98Hmi"
+            },
+            {
+              "display_url": "x.com/punkricksanche…",
+              "end": 56,
+              "expanded_url": "https://twitter.com/punkricksanchez/status/2125661913824497906",
+              "start": 33,
+              "url": "https://t.co/gkfhDOpuCn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125664171161530566",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2125664128807186432"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6473,
+          "impression_count": 1150836,
+          "like_count": 62356,
+          "quote_count": 219,
+          "reply_count": 82,
+          "retweet_count": 5766
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125661913824497906",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "FOUND IT https://t.co/gPmyz98Hmi https://t.co/gkfhDOpuCn"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-17T07:27:26.000Z",
+        "description": "最爱的宝宝妈妈主人老婆猫猫玩偶🥰@dandelion6238 \n好闺女@agteshdesu\n玖璋/Lystra she/her omni",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 16,
+                "username": "dandelion6238"
+              },
+              {
+                "end": 46,
+                "start": 35,
+                "username": "agteshdesu"
+              }
+            ]
+          }
+        },
+        "id": "1692075579850563584",
+        "is_identity_verified": false,
+        "location": "你醒来就彻底忘掉的那个梦里",
+        "most_recent_tweet_id": "2125940158289891784",
+        "name": "璋🏳️‍⚧️",
+        "pinned_tweet_id": "1921501230049677322",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1692075579850563584/1698142604",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060274602710855685/jxZxOqFv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 910,
+          "following_count": 1217,
+          "like_count": 3183,
+          "listed_count": 6,
+          "media_count": 410,
+          "tweet_count": 12398
+        },
+        "url": "",
+        "username": "10Lystra",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-30T23:45:34.000Z",
+        "description": "im like if rick sanchez was a 19 year old white guy from the midwest kinda.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "punkricksanchez.straw.page",
+                "end": 23,
+                "expanded_url": "https://punkricksanchez.straw.page",
+                "start": 0,
+                "url": "https://t.co/wltQfCjs9H"
+              }
+            ]
+          }
+        },
+        "id": "2105443815955873792",
+        "is_identity_verified": false,
+        "location": "proship/fic + shedrtwt dni",
+        "most_recent_tweet_id": "2125917585426518139",
+        "name": "PUNK 🧪🔥",
+        "pinned_tweet_id": "2105728779234762906",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2105443815955873792/1790812040",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105444037725388800/_w4fCPof_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 113,
+          "following_count": 72,
+          "like_count": 5133,
+          "listed_count": 3,
+          "media_count": 61,
+          "tweet_count": 1159
+        },
+        "url": "https://t.co/wltQfCjs9H",
+        "username": "punkricksanchez",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-26T00:06:59.000Z",
+        "description": "爱人@10Lystra",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 11,
+                "start": 2,
+                "username": "10Lystra"
+              }
+            ]
+          }
+        },
+        "id": "1739437517772926976",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125780169583632764",
+        "name": "尽",
+        "pinned_tweet_id": "1921504892352336027",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1739437517772926976/1758723557",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060275013014441989/90JFoO7y_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 552,
+          "following_count": 958,
+          "like_count": 6777,
+          "listed_count": 1,
+          "media_count": 16,
+          "tweet_count": 1088
+        },
+        "url": "",
+        "username": "Dandelion6238",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

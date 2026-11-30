@@ -1,0 +1,238 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1692075579850563584",
+    "conversation_id": "2126012044914950483",
+    "created_at": "2026-11-27T00:30:15.000Z",
+    "display_text_range": [
+      17,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T01:30:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126111322433818715"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1084445859410894848",
+          "start": 0,
+          "username": "Burningstone323"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126111322433818715",
+    "in_reply_to_user_id": "1084445859410894848",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126012044914950483",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Burningstone323 这个订阅是什么机制"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1692075579850563584",
+        "conversation_id": "2126012044914950483",
+        "created_at": "2026-11-27T00:30:15.000Z",
+        "display_text_range": [
+          17,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T01:30:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126111322433818715"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1084445859410894848",
+              "start": 0,
+              "username": "Burningstone323"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126111322433818715",
+        "in_reply_to_user_id": "1084445859410894848",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126012044914950483",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Burningstone323 这个订阅是什么机制"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1084445859410894848",
+        "conversation_id": "2126012044914950483",
+        "created_at": "2026-11-26T17:55:45.000Z",
+        "display_text_range": [
+          0,
+          93
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T18:55:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126012044914950483"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/TranquilityQAQ…",
+              "end": 117,
+              "expanded_url": "https://twitter.com/TranquilityQAQ/status/2125891513028956255",
+              "start": 94,
+              "url": "https://t.co/A97d0DEw4y"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126012044914950483",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 74,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125891513028956255",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "4.讨论:\n我们注意到，此人发帖频率维持在20分钟每一贴，且大量帖子充斥着主观判断且情绪化，即非常容易获取到很多人共鸣与关注，换句话说他选择了最有流量的打法\n更加值得注意的是，他开了蓝勾 https://t.co/A97d0DEw4y"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-17T07:27:26.000Z",
+        "description": "最爱的宝宝妈妈主人老婆猫猫玩偶🥰@dandelion6238 \n好闺女@agteshdesu\n玖璋/Lystra she/her omni",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 16,
+                "username": "dandelion6238"
+              },
+              {
+                "end": 46,
+                "start": 35,
+                "username": "agteshdesu"
+              }
+            ]
+          }
+        },
+        "id": "1692075579850563584",
+        "is_identity_verified": false,
+        "location": "你醒来就彻底忘掉的那个梦里",
+        "most_recent_tweet_id": "2126111322433818715",
+        "name": "璋🏳️‍⚧️",
+        "pinned_tweet_id": "1921501230049677322",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1692075579850563584/1698142604",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060274602710855685/jxZxOqFv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 911,
+          "following_count": 1218,
+          "like_count": 3190,
+          "listed_count": 5,
+          "media_count": 410,
+          "tweet_count": 12416
+        },
+        "url": "",
+        "username": "10Lystra",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-01-13T13:43:35.000Z",
+        "description": "蓝妈赛高/目前还是平平无奇的普通人/医学绝赞在读中/精神状态良好包不是地雷的/Take care yourself and be well/请友好的对待你的鳞状上皮细胞，除非他具有异型性或者出现在了不该出现的地方\n因对象od死亡致ptsd，极度反o",
+        "id": "1084445859410894848",
+        "is_identity_verified": false,
+        "location": "hospital",
+        "most_recent_tweet_id": "2126028864136892832",
+        "name": "一颗打火石",
+        "pinned_tweet_id": "1174959826503233537",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1084445859410894848/1658912209",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1549439556570624005/zSP2TpRS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 269,
+          "following_count": 484,
+          "like_count": 4551,
+          "listed_count": 1,
+          "media_count": 53,
+          "tweet_count": 1980
+        },
+        "url": "",
+        "username": "Burningstone323",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

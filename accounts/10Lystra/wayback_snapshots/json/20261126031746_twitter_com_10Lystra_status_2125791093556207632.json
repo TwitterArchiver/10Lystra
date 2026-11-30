@@ -1,0 +1,236 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1692075579850563584",
+    "conversation_id": "2125691572763218243",
+    "created_at": "2026-11-26T03:17:46.000Z",
+    "display_text_range": [
+      15,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T04:17:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125791093556207632"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "916034162167074816",
+          "start": 0,
+          "username": "HectoRtilla99"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125791093556207632",
+    "in_reply_to_user_id": "916034162167074816",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125691572763218243",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@HectoRtilla99 我草冰"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1692075579850563584",
+        "conversation_id": "2125691572763218243",
+        "created_at": "2026-11-26T03:17:46.000Z",
+        "display_text_range": [
+          15,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T04:17:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125791093556207632"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "916034162167074816",
+              "start": 0,
+              "username": "HectoRtilla99"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125791093556207632",
+        "in_reply_to_user_id": "916034162167074816",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125691572763218243",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HectoRtilla99 我草冰"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "916034162167074816",
+        "conversation_id": "2125691572763218243",
+        "created_at": "2026-11-25T20:42:19.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T21:42:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125691572763218243"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/6ixzag/status/…",
+              "end": 53,
+              "expanded_url": "https://twitter.com/6ixzag/status/2125333195281633539",
+              "start": 30,
+              "url": "https://t.co/E3xSDfvRpP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125691572763218243",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 266,
+          "impression_count": 71390,
+          "like_count": 17524,
+          "quote_count": 4,
+          "reply_count": 14,
+          "retweet_count": 1178
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125333195281633539",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Cabrón que te bebes al perro. https://t.co/E3xSDfvRpP"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-17T07:27:26.000Z",
+        "description": "最爱的宝宝妈妈主人老婆猫猫玩偶🥰@dandelion6238 \n好闺女@agteshdesu\n玖璋/Lystra she/her omni",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 16,
+                "username": "dandelion6238"
+              },
+              {
+                "end": 46,
+                "start": 35,
+                "username": "agteshdesu"
+              }
+            ]
+          }
+        },
+        "id": "1692075579850563584",
+        "is_identity_verified": false,
+        "location": "你醒来就彻底忘掉的那个梦里",
+        "most_recent_tweet_id": "2125791093556207632",
+        "name": "璋🏳️‍⚧️",
+        "pinned_tweet_id": "1921501230049677322",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1692075579850563584/1698142604",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060274602710855685/jxZxOqFv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 902,
+          "following_count": 1213,
+          "like_count": 3173,
+          "listed_count": 5,
+          "media_count": 410,
+          "tweet_count": 12339
+        },
+        "url": "",
+        "username": "10Lystra",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-10-05T20:15:38.000Z",
+        "description": "",
+        "id": "916034162167074816",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125693391208136962",
+        "name": "H3ctoR99",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/916034162167074816/1531128302",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1955521294042099712/-7Unx6Z8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 168,
+          "following_count": 1064,
+          "like_count": 1768,
+          "listed_count": 2,
+          "media_count": 713,
+          "tweet_count": 14317
+        },
+        "url": "",
+        "username": "HectoRtilla99",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

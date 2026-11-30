@@ -1,0 +1,256 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1692075579850563584",
+    "conversation_id": "2119670013066096805",
+    "created_at": "2026-11-10T01:26:21.000Z",
+    "display_text_range": [
+      10,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T02:26:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119964850051064109"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2108392923444441088",
+          "start": 0,
+          "username": "vacy8964"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119964850051064109",
+    "in_reply_to_user_id": "2108392923444441088",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119670013066096805",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@vacy8964 闹麻了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1072,
+        "media_key": "3_2119670006028079104",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWqUo9ZakAA8BZ1.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1692075579850563584",
+        "conversation_id": "2119670013066096805",
+        "created_at": "2026-11-10T01:26:21.000Z",
+        "display_text_range": [
+          10,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T02:26:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119964850051064109"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2108392923444441088",
+              "start": 0,
+              "username": "vacy8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119964850051064109",
+        "in_reply_to_user_id": "2108392923444441088",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119670013066096805",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@vacy8964 闹麻了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119670006028079104"
+          ]
+        },
+        "author_id": "2108392923444441088",
+        "conversation_id": "2119670013066096805",
+        "created_at": "2026-11-09T05:54:47.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T06:54:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119670013066096805"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/kfugqgV1tC",
+              "end": 29,
+              "expanded_url": "https://x.com/vacy8964/status/2119670013066096805/photo/1",
+              "media_key": "3_2119670006028079104",
+              "start": 6,
+              "url": "https://t.co/kfugqgV1tC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119670013066096805",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119670006028079104"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 33,
+          "impression_count": 46192,
+          "like_count": 754,
+          "quote_count": 2,
+          "reply_count": 108,
+          "retweet_count": 11
+        },
+        "reply_settings": "everyone",
+        "text": "这人咋了？ https://t.co/kfugqgV1tC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-17T07:27:26.000Z",
+        "description": "最爱的宝宝妈妈主人老婆猫猫玩偶🥰@dandelion6238 |妹妹@strf_9040c|好闺女@agteshdesu\n玖璋/Lystra she/her omni hrt2024.10.04",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 16,
+                "username": "dandelion6238"
+              },
+              {
+                "end": 45,
+                "start": 34,
+                "username": "strf_9040c"
+              },
+              {
+                "end": 60,
+                "start": 49,
+                "username": "agteshdesu"
+              }
+            ]
+          }
+        },
+        "id": "1692075579850563584",
+        "is_identity_verified": false,
+        "location": "你醒来就彻底忘掉的那个梦里",
+        "most_recent_tweet_id": "2119964850051064109",
+        "name": "璋🏳️‍⚧️",
+        "pinned_tweet_id": "1921501230049677322",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1692075579850563584/1698142604",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060274602710855685/jxZxOqFv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 884,
+          "following_count": 1200,
+          "like_count": 3040,
+          "listed_count": 5,
+          "media_count": 406,
+          "tweet_count": 11900
+        },
+        "url": "",
+        "username": "10Lystra",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-09T03:05:46.000Z",
+        "description": "加速主义，每日发表支言支语",
+        "id": "2108392923444441088",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119962499848278488",
+        "name": "胡锦涛也od 8964",
+        "pinned_tweet_id": "2119635177119060320",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2108392923444441088/1791515321",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115547980124274688/TpKqFd1w_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 177,
+          "following_count": 59,
+          "like_count": 1223,
+          "listed_count": 2,
+          "media_count": 46,
+          "tweet_count": 1509
+        },
+        "url": "",
+        "username": "vacy8964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

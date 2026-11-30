@@ -1,0 +1,250 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1692075579850563584",
+    "conversation_id": "2124362584736546974",
+    "created_at": "2026-11-22T18:45:30.000Z",
+    "display_text_range": [
+      13,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T19:45:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124575011692531871"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1884513420965482496",
+          "start": 0,
+          "username": "cool_light_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124575011692531871",
+    "in_reply_to_user_id": "1884513420965482496",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124362584736546974",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@cool_light_ 推送问题，一直挺恶心的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1692075579850563584",
+        "conversation_id": "2124362584736546974",
+        "created_at": "2026-11-22T18:45:30.000Z",
+        "display_text_range": [
+          13,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T19:45:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124575011692531871"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1884513420965482496",
+              "start": 0,
+              "username": "cool_light_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124575011692531871",
+        "in_reply_to_user_id": "1884513420965482496",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124362584736546974",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@cool_light_ 推送问题，一直挺恶心的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1884513420965482496",
+        "conversation_id": "2124362584736546974",
+        "created_at": "2026-11-22T04:41:23.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T05:41:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124362584736546974"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/cool_light_/st…",
+              "end": 74,
+              "expanded_url": "https://twitter.com/cool_light_/status/2123967969688711228",
+              "start": 51,
+              "url": "https://t.co/B9Q3XPNNOM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124362584736546974",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 2426,
+          "like_count": 55,
+          "quote_count": 0,
+          "reply_count": 8,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123967969688711228",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我记得大概2~3个月以前的推不是这样的，大家都很和平友爱。我很好奇，现在是什么一堆类人物种入侵推特了 https://t.co/B9Q3XPNNOM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-17T07:27:26.000Z",
+        "description": "最爱的宝宝妈妈主人老婆猫猫玩偶🥰@dandelion6238 |好闺女@agteshdesu\n玖璋/Lystra she/her omni",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 16,
+                "username": "dandelion6238"
+              },
+              {
+                "end": 46,
+                "start": 35,
+                "username": "agteshdesu"
+              }
+            ]
+          }
+        },
+        "id": "1692075579850563584",
+        "is_identity_verified": false,
+        "location": "你醒来就彻底忘掉的那个梦里",
+        "most_recent_tweet_id": "2124575011692531871",
+        "name": "璋🏳️‍⚧️",
+        "pinned_tweet_id": "1921501230049677322",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1692075579850563584/1698142604",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060274602710855685/jxZxOqFv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 893,
+          "following_count": 1204,
+          "like_count": 3092,
+          "listed_count": 5,
+          "media_count": 410,
+          "tweet_count": 12149
+        },
+        "url": "",
+        "username": "10Lystra",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-29T08:06:46.000Z",
+        "description": "神的诞生日 2011.11.1丨神的名字 冷光丨hrt：2026.8.19丨重抑重焦丨🔪✋丨💊丨友一切丨文拉法辛 阿立哌唑 碳酸锂重度依赖丨好想成为心理委员啊丨棍母丨对象是阿普唑仑丨喜欢女的",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/coollight",
+                "end": 23,
+                "expanded_url": "https://ngl.link/coollight",
+                "start": 0,
+                "url": "https://t.co/cegg0LGnRf"
+              }
+            ]
+          }
+        },
+        "id": "1884513420965482496",
+        "is_identity_verified": false,
+        "location": "向我发送匿名消息→",
+        "most_recent_tweet_id": "2124420870127161640",
+        "name": "昨日的梦是否醒来🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1884513420965482496/1792052879",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110569323505049600/Jri7wgUj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 603,
+          "following_count": 967,
+          "like_count": 1954,
+          "listed_count": 1,
+          "media_count": 36,
+          "tweet_count": 683
+        },
+        "url": "https://t.co/cegg0LGnRf",
+        "username": "cool_light_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

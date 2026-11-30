@@ -1,0 +1,326 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1692075579850563584",
+    "conversation_id": "2121178527865389335",
+    "created_at": "2026-11-18T00:54:45.000Z",
+    "display_text_range": [
+      19,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T01:54:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122855997438071044"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2105470749217800192",
+          "start": 0,
+          "username": "gscdrd3"
+        },
+        {
+          "end": 18,
+          "id": "1248652509725351936",
+          "start": 9,
+          "username": "hudi4935"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122855997438071044",
+    "in_reply_to_user_id": "2105470749217800192",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122234173364842512",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@gscdrd3 @hudi4935 再操串死"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 282,
+        "media_key": "16_2122234060819116033",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HXOwol1bsAEg-TG.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HXOwol1bsAEg-TG.mp4"
+          }
+        ],
+        "width": 480
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1692075579850563584",
+        "conversation_id": "2121178527865389335",
+        "created_at": "2026-11-18T00:54:45.000Z",
+        "display_text_range": [
+          19,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T01:54:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122855997438071044"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2105470749217800192",
+              "start": 0,
+              "username": "gscdrd3"
+            },
+            {
+              "end": 18,
+              "id": "1248652509725351936",
+              "start": 9,
+              "username": "hudi4935"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122855997438071044",
+        "in_reply_to_user_id": "2105470749217800192",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122234173364842512",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@gscdrd3 @hudi4935 再操串死"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2122234060819116033"
+          ]
+        },
+        "author_id": "2105470749217800192",
+        "conversation_id": "2121178527865389335",
+        "created_at": "2026-11-16T07:43:50.000Z",
+        "display_text_range": [
+          10,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T08:43:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122234173364842512"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1248652509725351936",
+              "start": 0,
+              "username": "hudi4935"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/XZ9IipOXdP",
+              "end": 58,
+              "expanded_url": "https://x.com/gscdrd3/status/2122234173364842512/photo/1",
+              "media_key": "16_2122234060819116033",
+              "start": 35,
+              "url": "https://t.co/XZ9IipOXdP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122234173364842512",
+        "in_reply_to_user_id": "1248652509725351936",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "16_2122234060819116033"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 4063,
+          "like_count": 34,
+          "quote_count": 1,
+          "reply_count": 8,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121178527865389335",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hudi4935 唉姐妹我好心疼你啊评论区的br0点子破防的好厉害 https://t.co/XZ9IipOXdP"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-17T07:27:26.000Z",
+        "description": "最爱的宝宝妈妈主人老婆猫猫玩偶🥰@dandelion6238 |妹妹@strf_9040c|好闺女@agteshdesu\n玖璋/Lystra she/her omni hrt2024.10.04",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 16,
+                "username": "dandelion6238"
+              },
+              {
+                "end": 45,
+                "start": 34,
+                "username": "strf_9040c"
+              },
+              {
+                "end": 60,
+                "start": 49,
+                "username": "agteshdesu"
+              }
+            ]
+          }
+        },
+        "id": "1692075579850563584",
+        "is_identity_verified": false,
+        "location": "你醒来就彻底忘掉的那个梦里",
+        "most_recent_tweet_id": "2122855997438071044",
+        "name": "璋🏳️‍⚧️",
+        "pinned_tweet_id": "1921501230049677322",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1692075579850563584/1698142604",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060274602710855685/jxZxOqFv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 888,
+          "following_count": 1204,
+          "like_count": 3059,
+          "listed_count": 5,
+          "media_count": 408,
+          "tweet_count": 11992
+        },
+        "url": "",
+        "username": "10Lystra",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-01T01:33:04.000Z",
+        "description": "he/she/they  @dual_runplex",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 26,
+                "start": 13,
+                "username": "dual_runplex"
+              }
+            ]
+          }
+        },
+        "id": "2105470749217800192",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122718180292571249",
+        "name": "网调且骚爹",
+        "pinned_tweet_id": "2119618606648688650",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2105470749217800192/1790818590",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117167669103509506/lWfFGaXH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1084,
+          "following_count": 960,
+          "like_count": 891,
+          "listed_count": 4,
+          "media_count": 151,
+          "tweet_count": 1202
+        },
+        "url": "",
+        "username": "gscdrd3",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-04-10T16:42:26.000Z",
+        "description": "lesbian",
+        "id": "1248652509725351936",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121635441858515399",
+        "name": "闷声发大财",
+        "pinned_tweet_id": "1695841548490129861",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1248652509725351936/1658902081",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1641615838175277056/Fe2ekuWs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 854,
+          "following_count": 1228,
+          "like_count": 32039,
+          "listed_count": 2,
+          "media_count": 588,
+          "tweet_count": 7146
+        },
+        "url": "",
+        "username": "hudi4935",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

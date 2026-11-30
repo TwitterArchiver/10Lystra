@@ -1,0 +1,451 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1692075579850563584",
+    "conversation_id": "2123771586956427432",
+    "created_at": "2026-11-20T17:38:28.000Z",
+    "display_text_range": [
+      60,
+      70
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T18:38:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123833369322779038"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2070176524091936768",
+          "start": 0,
+          "username": "c0wnow"
+        },
+        {
+          "end": 17,
+          "id": "2081202468592230400",
+          "start": 8,
+          "username": "Cazima_1"
+        },
+        {
+          "end": 28,
+          "id": "2092667492531605504",
+          "start": 18,
+          "username": "aginlab12"
+        },
+        {
+          "end": 45,
+          "id": "1800905994186432512",
+          "start": 29,
+          "username": "Hoshino_Iroha10"
+        },
+        {
+          "end": 59,
+          "id": "2041449281677045760",
+          "start": 46,
+          "username": "Sorcerer1311"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123833369322779038",
+    "in_reply_to_user_id": "2070176524091936768",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123820637731029278",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@c0wnow @Cazima_1 @aginlab12 @Hoshino_Iroha10 @Sorcerer1311 世界上还是好药商多啊"
+  },
+  "errors": [
+    {
+      "detail": "User is unavailable: [Sorcerer1311].",
+      "parameter": "entities.mentions.username",
+      "resource_id": "Sorcerer1311",
+      "resource_type": "user",
+      "title": "Resource Unavailable Error",
+      "type": "https://api.x.com/2/problems/resource-unavailable"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1692075579850563584",
+        "conversation_id": "2123771586956427432",
+        "created_at": "2026-11-20T17:38:28.000Z",
+        "display_text_range": [
+          60,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T18:38:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123833369322779038"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2070176524091936768",
+              "start": 0,
+              "username": "c0wnow"
+            },
+            {
+              "end": 17,
+              "id": "2081202468592230400",
+              "start": 8,
+              "username": "Cazima_1"
+            },
+            {
+              "end": 28,
+              "id": "2092667492531605504",
+              "start": 18,
+              "username": "aginlab12"
+            },
+            {
+              "end": 45,
+              "id": "1800905994186432512",
+              "start": 29,
+              "username": "Hoshino_Iroha10"
+            },
+            {
+              "end": 59,
+              "id": "2041449281677045760",
+              "start": 46,
+              "username": "Sorcerer1311"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123833369322779038",
+        "in_reply_to_user_id": "2070176524091936768",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123820637731029278",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@c0wnow @Cazima_1 @aginlab12 @Hoshino_Iroha10 @Sorcerer1311 世界上还是好药商多啊"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2070176524091936768",
+        "conversation_id": "2123771586956427432",
+        "created_at": "2026-11-20T16:47:53.000Z",
+        "display_text_range": [
+          52,
+          102
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T17:47:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123820637731029278"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2081202468592230400",
+              "start": 0,
+              "username": "Cazima_1"
+            },
+            {
+              "end": 20,
+              "id": "2092667492531605504",
+              "start": 10,
+              "username": "aginlab12"
+            },
+            {
+              "end": 37,
+              "id": "1800905994186432512",
+              "start": 21,
+              "username": "Hoshino_Iroha10"
+            },
+            {
+              "end": 51,
+              "id": "2041449281677045760",
+              "start": 38,
+              "username": "Sorcerer1311"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123820637731029278",
+        "in_reply_to_user_id": "2081202468592230400",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 61,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123819901282550007",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Cazima_1 @aginlab12 @Hoshino_Iroha10 @Sorcerer1311 和一个药商起了冲突，对方扬言要找国安弄死这位，随后警察找到了这位的学校，但是目前不确定之间是否有关系"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-17T07:27:26.000Z",
+        "description": "最爱的宝宝妈妈主人老婆猫猫玩偶🥰@dandelion6238 |妹妹@strf_9040c|好闺女@agteshdesu\n玖璋/Lystra she/her omni hrt2024.10.04",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 16,
+                "username": "dandelion6238"
+              },
+              {
+                "end": 45,
+                "start": 34,
+                "username": "strf_9040c"
+              },
+              {
+                "end": 60,
+                "start": 49,
+                "username": "agteshdesu"
+              }
+            ]
+          }
+        },
+        "id": "1692075579850563584",
+        "is_identity_verified": false,
+        "location": "你醒来就彻底忘掉的那个梦里",
+        "most_recent_tweet_id": "2123833369322779038",
+        "name": "璋🏳️‍⚧️",
+        "pinned_tweet_id": "1921501230049677322",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1692075579850563584/1698142604",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060274602710855685/jxZxOqFv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 890,
+          "following_count": 1200,
+          "like_count": 3065,
+          "listed_count": 5,
+          "media_count": 408,
+          "tweet_count": 12042
+        },
+        "url": "",
+        "username": "10Lystra",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-25T16:08:59.000Z",
+        "description": "简介",
+        "id": "2070176524091936768",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123829655379787831",
+        "name": "rEI2y",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2070176524091936768/1782482520",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113478267084972033/1BnPsPJk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2,
+          "following_count": 38,
+          "like_count": 214,
+          "listed_count": 0,
+          "media_count": 8,
+          "tweet_count": 48
+        },
+        "url": "",
+        "username": "c0wnow",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-26T02:20:40.000Z",
+        "description": "推特新人(?) § 似乎不介意任何话题 § 淳朴善良不troll § 好想吃氯硝西泮(?) §🌹 § 头像偷的 @susudust",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 65,
+                "start": 56,
+                "username": "susudust"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/cazima",
+                "end": 23,
+                "expanded_url": "http://t.me/cazima",
+                "start": 0,
+                "url": "https://t.co/BlYv1qelo8"
+              }
+            ]
+          }
+        },
+        "id": "2081202468592230400",
+        "is_identity_verified": false,
+        "location": "?",
+        "most_recent_tweet_id": "2123821264989245776",
+        "name": "Cazima",
+        "pinned_tweet_id": "2082064650498416695",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2081202468592230400/1785169995",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2081204773672595456/w7Zk7rtg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 41,
+          "following_count": 82,
+          "like_count": 1763,
+          "listed_count": 0,
+          "media_count": 10,
+          "tweet_count": 493
+        },
+        "url": "https://t.co/BlYv1qelo8",
+        "username": "Cazima_1",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-26T17:37:45.000Z",
+        "description": "May we meet again in the sunlight\n当朋友圈发🩵🩷🤍💛💜🖤INFP\n生活号里推@Lanbmiiww\nMtX/F•non-binary｜LGBTQ➕｜民国99年组装出厂｜she/her｜天残也不年龄党｜涛蛤腊包小矮人｜民社｜勉强家长党\n小证hrt：26.6.16",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 65,
+                "start": 55,
+                "username": "Lanbmiiww"
+              }
+            ]
+          }
+        },
+        "id": "2092667492531605504",
+        "is_identity_verified": false,
+        "location": "康米天国",
+        "most_recent_tweet_id": "2123823393774641363",
+        "name": "兰维妮娅🏳️‍⚧️☭🏳️‍🌈",
+        "pinned_tweet_id": "2106861676662493388",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2092667492531605504/1793355253",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111365457693552640/gUmIOrxC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1806,
+          "following_count": 1623,
+          "like_count": 32075,
+          "listed_count": 9,
+          "media_count": 47,
+          "tweet_count": 4472
+        },
+        "url": "",
+        "username": "aginlab12",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-12T15:00:31.000Z",
+        "description": "学生です 低强度刷推 \nHRT 2026.10.18🏳️‍⚧️ | INTP/F | BMI22.8 | 入门OIer | 航拍 | 正體中文🇹🇼 简体中文🇨🇳 日本語🇯🇵正在学 | 不会打音游\n📬 https://t.co/PvmynagsX5\n\n「人生、二十七で死ねるならロックンロールは僕を救った」",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/hoshino_iroha10",
+                "end": 123,
+                "expanded_url": "http://ngl.link/hoshino_iroha10",
+                "start": 100,
+                "url": "https://t.co/PvmynagsX5"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/hoshino_iroha10",
+                "end": 23,
+                "expanded_url": "https://ngl.link/hoshino_iroha10",
+                "start": 0,
+                "url": "https://t.co/AQCy4BsVsT"
+              }
+            ]
+          }
+        },
+        "id": "1800905994186432512",
+        "is_identity_verified": false,
+        "location": "秦城监狱",
+        "most_recent_tweet_id": "2123791321848848811",
+        "name": "星野いろは🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1800905994186432512/1780323920",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061063208686030848/Ab8l7idB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 711,
+          "following_count": 1983,
+          "like_count": 94738,
+          "listed_count": 0,
+          "media_count": 479,
+          "tweet_count": 5505
+        },
+        "url": "https://t.co/AQCy4BsVsT",
+        "username": "Hoshino_Iroha10",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

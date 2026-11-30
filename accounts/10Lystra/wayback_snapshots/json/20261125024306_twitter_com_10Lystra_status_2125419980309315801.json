@@ -1,0 +1,220 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1692075579850563584",
+    "conversation_id": "2125419980309315801",
+    "created_at": "2026-11-25T02:43:06.000Z",
+    "display_text_range": [
+      0,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T03:43:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125419980309315801"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1820926877592121344",
+          "start": 3,
+          "username": "eryc811"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125419980309315801",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125224029137285324",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @eryc811: 确实很咸，倒是没感觉苦，称了大概10g左右泡水喝了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1692075579850563584",
+        "conversation_id": "2125419980309315801",
+        "created_at": "2026-11-25T02:43:06.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T03:43:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125419980309315801"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1820926877592121344",
+              "start": 3,
+              "username": "eryc811"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125419980309315801",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125224029137285324",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @eryc811: 确实很咸，倒是没感觉苦，称了大概10g左右泡水喝了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1820926877592121344",
+        "conversation_id": "2125224029137285324",
+        "created_at": "2026-11-24T13:44:27.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T14:44:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125224029137285324"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125224029137285324",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 557,
+          "like_count": 11,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "确实很咸，倒是没感觉苦，称了大概10g左右泡水喝了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-17T07:27:26.000Z",
+        "description": "最爱的宝宝妈妈主人老婆猫猫玩偶🥰@dandelion6238 \n好闺女@agteshdesu\n玖璋/Lystra she/her omni",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 16,
+                "username": "dandelion6238"
+              },
+              {
+                "end": 46,
+                "start": 35,
+                "username": "agteshdesu"
+              }
+            ]
+          }
+        },
+        "id": "1692075579850563584",
+        "is_identity_verified": false,
+        "location": "你醒来就彻底忘掉的那个梦里",
+        "most_recent_tweet_id": "2125419980309315801",
+        "name": "璋🏳️‍⚧️",
+        "pinned_tweet_id": "1921501230049677322",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1692075579850563584/1698142604",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060274602710855685/jxZxOqFv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 897,
+          "following_count": 1212,
+          "like_count": 3152,
+          "listed_count": 5,
+          "media_count": 410,
+          "tweet_count": 12261
+        },
+        "url": "",
+        "username": "10Lystra",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-06T20:56:21.000Z",
+        "description": "出产日期2009.3.13｜17｜mtf｜od｜双相情感障碍｜\n当我死去，请不要将我埋葬，我愿漂流海上，身后是永不沉没的故乡",
+        "id": "1820926877592121344",
+        "is_identity_verified": false,
+        "location": "伊宁",
+        "most_recent_tweet_id": "2125224029137285324",
+        "name": "eryc 🍥",
+        "pinned_tweet_id": "2115080640143999104",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1820926877592121344/1792894613",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113817520620933120/BNsslZuI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 110,
+          "following_count": 138,
+          "like_count": 2236,
+          "listed_count": 1,
+          "media_count": 5,
+          "tweet_count": 270
+        },
+        "url": "",
+        "username": "eryc811",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

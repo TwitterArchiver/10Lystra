@@ -1,0 +1,313 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1692075579850563584",
+    "conversation_id": "2121977319229423928",
+    "created_at": "2026-11-16T03:32:12.000Z",
+    "display_text_range": [
+      22,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T04:32:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122170848601911739"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1582160749648285697",
+          "start": 0,
+          "username": "Dangdangpi"
+        },
+        {
+          "end": 21,
+          "id": "1669681207460925441",
+          "start": 12,
+          "username": "cj251051"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122170848601911739",
+    "in_reply_to_user_id": "1582160749648285697",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121977319229423928",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Dangdangpi @cj251051 她上线了会难过的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1692075579850563584",
+        "conversation_id": "2121977319229423928",
+        "created_at": "2026-11-16T03:32:12.000Z",
+        "display_text_range": [
+          22,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T04:32:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122170848601911739"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1582160749648285697",
+              "start": 0,
+              "username": "Dangdangpi"
+            },
+            {
+              "end": 21,
+              "id": "1669681207460925441",
+              "start": 12,
+              "username": "cj251051"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122170848601911739",
+        "in_reply_to_user_id": "1582160749648285697",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121977319229423928",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Dangdangpi @cj251051 她上线了会难过的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1582160749648285697",
+        "conversation_id": "2121977319229423928",
+        "created_at": "2026-11-15T14:43:11.000Z",
+        "display_text_range": [
+          0,
+          109
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T15:43:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121977319229423928"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 96,
+              "id": "1669681207460925441",
+              "start": 87,
+              "username": "cj251051"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121977319229423928",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 633,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "决定了，高考完找不了春江就自杀，嗯对喵\n\n想考到和春江同一个地方的学校，没考到的话不知道家里人愿不愿意出钱让我去找春江租房子呜呜\n\n我好想你春江，什么时候才能重新联系上呜呜\n@cj251051 春江我好想你，毎日都好想"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-17T07:27:26.000Z",
+        "description": "最爱的宝宝妈妈主人老婆猫猫玩偶🥰@dandelion6238 |妹妹@strf_9040c|好闺女@agteshdesu\n玖璋/Lystra she/her omni hrt2024.10.04",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 16,
+                "username": "dandelion6238"
+              },
+              {
+                "end": 45,
+                "start": 34,
+                "username": "strf_9040c"
+              },
+              {
+                "end": 60,
+                "start": 49,
+                "username": "agteshdesu"
+              }
+            ]
+          }
+        },
+        "id": "1692075579850563584",
+        "is_identity_verified": false,
+        "location": "你醒来就彻底忘掉的那个梦里",
+        "most_recent_tweet_id": "2122170848601911739",
+        "name": "璋🏳️‍⚧️",
+        "pinned_tweet_id": "1921501230049677322",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1692075579850563584/1698142604",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060274602710855685/jxZxOqFv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 886,
+          "following_count": 1197,
+          "like_count": 3051,
+          "listed_count": 5,
+          "media_count": 407,
+          "tweet_count": 11950
+        },
+        "url": "",
+        "username": "10Lystra",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-18T00:05:01.000Z",
+        "description": "08|晓山瑞希| mtf🍥🏳️‍⚧️|互fo|OI中退|扩列dd|小证含糖\n最爱的春江宝宝(爱人)@cj251051\n最爱最喜欢的姐姐@byeddsrem\n想要爱，铛铛的未来要和春江一起",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 58,
+                "start": 49,
+                "username": "cj251051"
+              },
+              {
+                "end": 77,
+                "start": 67,
+                "username": "byeddsrem"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/dangdangpi",
+                "end": 23,
+                "expanded_url": "https://t.me/dangdangpi",
+                "start": 0,
+                "url": "https://t.co/Qt2xnf19bI"
+              }
+            ]
+          }
+        },
+        "id": "1582160749648285697",
+        "is_identity_verified": false,
+        "location": "誰もいないの世界",
+        "most_recent_tweet_id": "2121977319229423928",
+        "name": "铛铛🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1582160749648285697/1715620509",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076289489815945216/r8olOEvp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 309,
+          "following_count": 287,
+          "like_count": 3335,
+          "listed_count": 1,
+          "media_count": 62,
+          "tweet_count": 997
+        },
+        "url": "https://t.co/Qt2xnf19bI",
+        "username": "Dangdangpi",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2023-06-16T12:20:11.000Z",
+        "description": "人生如逆旅，我亦是行人\n\n最爱的铛铛...@Dangdangpi\n\n泛性恋mtf/mtx｜蒟蒻MOer&BOer｜ACGN｜摄影｜光学设计｜Mamiya C330｜书法｜音乐理论｜低浓度二次元\n\n哲学和法学｜语言学｜自然科学｜数学｜PLT｜Math. logic｜Lean 4\n\n分析心理学｜INFJ｜人间观察者",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 32,
+                "start": 21,
+                "username": "Dangdangpi"
+              }
+            ]
+          }
+        },
+        "id": "1669681207460925441",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2096101478469681345",
+        "name": "春江🌸",
+        "pinned_tweet_id": "2083934100780732814",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1669681207460925441/1784010551",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1948205042466742272/VtEDi8N-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 604,
+          "following_count": 1256,
+          "like_count": 1400,
+          "listed_count": 0,
+          "media_count": 77,
+          "tweet_count": 470
+        },
+        "url": "",
+        "username": "cj251051",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

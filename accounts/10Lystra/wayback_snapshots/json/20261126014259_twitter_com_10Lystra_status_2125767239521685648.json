@@ -1,0 +1,336 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1692075579850563584",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to makeup, perfumes and skin care",
+          "id": "1557696505548394496",
+          "name": "Beauty, Cosmetic & Personal Care Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "description": "Beauty",
+          "id": "850395585941086209",
+          "name": "Beauty"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1256236649253449729",
+          "name": "Fashion & beauty"
+        }
+      }
+    ],
+    "conversation_id": "2125767239521685648",
+    "created_at": "2026-11-26T01:42:59.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T02:42:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125767239521685648"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1256188734514421761",
+          "start": 3,
+          "username": "So2LUsoVpUPZ9Rp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125767239521685648",
+    "lang": "ko",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 103
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125411961118785691",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "mentionedUsers",
+    "text": "RT @So2LUsoVpUPZ9Rp: 애초에 트랜스젠더가 성별고정관념 강화의 범인이라면\n트랜스젠더 화장품 광고, 아이돌, 모델이 시스여성을 제치고 미디어에 도배된 수준이어야 할텐데\n현실은 트젠인구 1%이고 차별과 혐오로 취직도 힘든데\n혐오자들의 평행…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1692075579850563584",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to makeup, perfumes and skin care",
+              "id": "1557696505548394496",
+              "name": "Beauty, Cosmetic & Personal Care Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Beauty",
+              "id": "850395585941086209",
+              "name": "Beauty"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1256236649253449729",
+              "name": "Fashion & beauty"
+            }
+          }
+        ],
+        "conversation_id": "2125767239521685648",
+        "created_at": "2026-11-26T01:42:59.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T02:42:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125767239521685648"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1256188734514421761",
+              "start": 3,
+              "username": "So2LUsoVpUPZ9Rp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125767239521685648",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 103
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125411961118785691",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "mentionedUsers",
+        "text": "RT @So2LUsoVpUPZ9Rp: 애초에 트랜스젠더가 성별고정관념 강화의 범인이라면\n트랜스젠더 화장품 광고, 아이돌, 모델이 시스여성을 제치고 미디어에 도배된 수준이어야 할텐데\n현실은 트젠인구 1%이고 차별과 혐오로 취직도 힘든데\n혐오자들의 평행…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1256188734514421761",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to makeup, perfumes and skin care",
+              "id": "1557696505548394496",
+              "name": "Beauty, Cosmetic & Personal Care Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Beauty",
+              "id": "850395585941086209",
+              "name": "Beauty"
+            }
+          }
+        ],
+        "conversation_id": "2125411961118785691",
+        "created_at": "2026-11-25T02:11:14.000Z",
+        "display_text_range": [
+          0,
+          134
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T03:11:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125411961118785691"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/nunnu_512/stat…",
+              "end": 158,
+              "expanded_url": "https://twitter.com/nunnu_512/status/2125403861414543504",
+              "start": 135,
+              "url": "https://t.co/RQIpKNVmz2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125411961118785691",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 34,
+          "impression_count": 5634,
+          "like_count": 370,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 103
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125403861414543504",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "mentionedUsers",
+        "text": "애초에 트랜스젠더가 성별고정관념 강화의 범인이라면\n트랜스젠더 화장품 광고, 아이돌, 모델이 시스여성을 제치고 미디어에 도배된 수준이어야 할텐데\n현실은 트젠인구 1%이고 차별과 혐오로 취직도 힘든데\n혐오자들의 평행세계에선 트랜스여성이 메이저? https://t.co/RQIpKNVmz2"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-17T07:27:26.000Z",
+        "description": "最爱的宝宝妈妈主人老婆猫猫玩偶🥰@dandelion6238 \n好闺女@agteshdesu\n玖璋/Lystra she/her omni",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 16,
+                "username": "dandelion6238"
+              },
+              {
+                "end": 46,
+                "start": 35,
+                "username": "agteshdesu"
+              }
+            ]
+          }
+        },
+        "id": "1692075579850563584",
+        "is_identity_verified": false,
+        "location": "你醒来就彻底忘掉的那个梦里",
+        "most_recent_tweet_id": "2125767239521685648",
+        "name": "璋🏳️‍⚧️",
+        "pinned_tweet_id": "1921501230049677322",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1692075579850563584/1698142604",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060274602710855685/jxZxOqFv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 902,
+          "following_count": 1212,
+          "like_count": 3168,
+          "listed_count": 5,
+          "media_count": 410,
+          "tweet_count": 12320
+        },
+        "url": "",
+        "username": "10Lystra",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-05-01T11:48:40.000Z",
+        "description": "비혼탈코여성/트젠혐안사요",
+        "id": "1256188734514421761",
+        "is_identity_verified": false,
+        "location": ".",
+        "most_recent_tweet_id": "2125763194396500246",
+        "name": "트랜스 혐오 반대하는 비혼탈코여성💪🌈🕯🎗️",
+        "pinned_tweet_id": "2098448766714191991",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1256188734514421761/1588853550",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1342652257171488770/aXKZeTP7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 355,
+          "following_count": 232,
+          "like_count": 3854,
+          "listed_count": 0,
+          "media_count": 778,
+          "tweet_count": 263697
+        },
+        "url": "",
+        "username": "So2LUsoVpUPZ9Rp",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

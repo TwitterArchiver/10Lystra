@@ -1,0 +1,209 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1692075579850563584",
+    "conversation_id": "2126856935680925957",
+    "created_at": "2026-11-29T01:59:08.000Z",
+    "display_text_range": [
+      17,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T02:59:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126858467692691612"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1735938952731693056",
+          "start": 0,
+          "username": "IWantMyLilDoggy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126858467692691612",
+    "in_reply_to_user_id": "1735938952731693056",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126856935680925957",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@IWantMyLilDoggy 😢"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2126856935680925957].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2126856935680925957",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2126856935680925957"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1692075579850563584",
+        "conversation_id": "2126856935680925957",
+        "created_at": "2026-11-29T01:59:08.000Z",
+        "display_text_range": [
+          17,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T02:59:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126858467692691612"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1735938952731693056",
+              "start": 0,
+              "username": "IWantMyLilDoggy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126858467692691612",
+        "in_reply_to_user_id": "1735938952731693056",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126856935680925957",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@IWantMyLilDoggy 😢"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-17T07:27:26.000Z",
+        "description": "最爱的宝宝妈妈主人老婆猫猫玩偶🥰@dandelion6238 \n好闺女@agteshdesu\n玖璋/Lystra she/her omni",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 16,
+                "username": "dandelion6238"
+              },
+              {
+                "end": 46,
+                "start": 35,
+                "username": "agteshdesu"
+              }
+            ]
+          }
+        },
+        "id": "1692075579850563584",
+        "is_identity_verified": false,
+        "location": "你醒来就彻底忘掉的那个梦里",
+        "most_recent_tweet_id": "2126858467692691612",
+        "name": "璋🏳️‍⚧️",
+        "pinned_tweet_id": "1921501230049677322",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1692075579850563584/1698142604",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060274602710855685/jxZxOqFv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 918,
+          "following_count": 1217,
+          "like_count": 3254,
+          "listed_count": 5,
+          "media_count": 411,
+          "tweet_count": 12529
+        },
+        "url": "",
+        "username": "10Lystra",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2023-12-16T08:24:56.000Z",
+        "description": "会在某天突然变成悲叹之种的魔法少猫饭团喵/关注你是因为我喜欢你，请回关我我想和你聊天（也可以不回）/关注请求选择性通过/大号是@FTMiaoX /这个号含有理智丧失的胡言乱语和xp放出/通向“我”的门在此为你打开/对不起其实我真的只是个天天乱发抽象文案的弱智",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 71,
+                "start": 63,
+                "username": "FTMiaoX"
+              }
+            ]
+          }
+        },
+        "id": "1735938952731693056",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107982635163394146",
+        "name": "🏳️‍⚧️鬼楽坂 鬼斬🏳️‍🌈",
+        "pinned_tweet_id": "1948418960526893155",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1735938952731693056/1702715270",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1748867381575716865/7grjcDZc_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 548,
+          "following_count": 732,
+          "like_count": 39908,
+          "listed_count": 1,
+          "media_count": 137,
+          "tweet_count": 3870
+        },
+        "url": "",
+        "username": "IWantMyLilDoggy",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,278 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1692075579850563584",
+    "conversation_id": "2121588571962589192",
+    "created_at": "2026-11-16T04:42:33.000Z",
+    "display_text_range": [
+      20,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T05:42:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122188548883521873"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 6,
+          "id": "2057312340056707073",
+          "start": 0,
+          "username": "3k4k7"
+        },
+        {
+          "end": 19,
+          "id": "2039262228432424960",
+          "start": 7,
+          "username": "Hetti698697"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122188548883521873",
+    "in_reply_to_user_id": "2057312340056707073",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121790578648355265",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@3k4k7 @Hetti698697 拉拉又不直"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1692075579850563584",
+        "conversation_id": "2121588571962589192",
+        "created_at": "2026-11-16T04:42:33.000Z",
+        "display_text_range": [
+          20,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T05:42:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122188548883521873"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 6,
+              "id": "2057312340056707073",
+              "start": 0,
+              "username": "3k4k7"
+            },
+            {
+              "end": 19,
+              "id": "2039262228432424960",
+              "start": 7,
+              "username": "Hetti698697"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122188548883521873",
+        "in_reply_to_user_id": "2057312340056707073",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121790578648355265",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@3k4k7 @Hetti698697 拉拉又不直"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2057312340056707073",
+        "conversation_id": "2121588571962589192",
+        "created_at": "2026-11-15T02:21:09.000Z",
+        "display_text_range": [
+          13,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T03:21:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121790578648355265"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2039262228432424960",
+              "start": 0,
+              "username": "Hetti698697"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121790578648355265",
+        "in_reply_to_user_id": "2039262228432424960",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 14793,
+          "like_count": 281,
+          "quote_count": 1,
+          "reply_count": 5,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121588571962589192",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Hetti698697 你是顺拉拉吧😂你在这里搞鄙视链就不顺直了么？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-17T07:27:26.000Z",
+        "description": "最爱的宝宝妈妈主人老婆猫猫玩偶🥰@dandelion6238 |妹妹@strf_9040c|好闺女@agteshdesu\n玖璋/Lystra she/her omni hrt2024.10.04",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 16,
+                "username": "dandelion6238"
+              },
+              {
+                "end": 45,
+                "start": 34,
+                "username": "strf_9040c"
+              },
+              {
+                "end": 60,
+                "start": 49,
+                "username": "agteshdesu"
+              }
+            ]
+          }
+        },
+        "id": "1692075579850563584",
+        "is_identity_verified": false,
+        "location": "你醒来就彻底忘掉的那个梦里",
+        "most_recent_tweet_id": "2122188548883521873",
+        "name": "璋🏳️‍⚧️",
+        "pinned_tweet_id": "1921501230049677322",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1692075579850563584/1698142604",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060274602710855685/jxZxOqFv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 886,
+          "following_count": 1198,
+          "like_count": 3051,
+          "listed_count": 5,
+          "media_count": 407,
+          "tweet_count": 11957
+        },
+        "url": "",
+        "username": "10Lystra",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-21T04:07:57.000Z",
+        "description": "",
+        "id": "2057312340056707073",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121817736028602464",
+        "name": "晚来风急",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057312897072779264/CXcj6q3P_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 24,
+          "like_count": 33,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 7
+        },
+        "url": "",
+        "username": "3k4k7",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-01T08:43:08.000Z",
+        "description": "les🏳️‍🌈你猜我什么属性，不分10因为搞不懂二进制。\n不谈不约结婚可以d我\n会胡乱讲话发帖仅仅代表那个时候的限时想法不代表我一直会那么想",
+        "id": "2039262228432424960",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122168468988694783",
+        "name": "La Brisa",
+        "pinned_tweet_id": "2106989256560562325",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112161881310056449/7AW2UYg1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 424,
+          "following_count": 233,
+          "like_count": 9382,
+          "listed_count": 1,
+          "media_count": 150,
+          "tweet_count": 3631
+        },
+        "url": "",
+        "username": "Hetti698697",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

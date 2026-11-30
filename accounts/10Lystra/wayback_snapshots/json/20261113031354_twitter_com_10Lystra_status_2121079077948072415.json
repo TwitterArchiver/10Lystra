@@ -1,0 +1,433 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1692075579850563584",
+    "conversation_id": "2121015293572960564",
+    "created_at": "2026-11-13T03:13:54.000Z",
+    "display_text_range": [
+      25,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T04:13:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121079077948072415"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1704323388787879937",
+          "start": 0,
+          "username": "nesstx97"
+        },
+        {
+          "end": 24,
+          "id": "604988212",
+          "start": 10,
+          "username": "MotivacionesF"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121079077948072415",
+    "in_reply_to_user_id": "1704323388787879937",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121043825455976501",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@nesstx97 @MotivacionesF 😂"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 234,
+        "media_key": "3_2121043821614014464",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW92HjRXIAAm-Ct.jpg",
+        "width": 236
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1692075579850563584",
+        "conversation_id": "2121015293572960564",
+        "created_at": "2026-11-13T03:13:54.000Z",
+        "display_text_range": [
+          25,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T04:13:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121079077948072415"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1704323388787879937",
+              "start": 0,
+              "username": "nesstx97"
+            },
+            {
+              "end": 24,
+              "id": "604988212",
+              "start": 10,
+              "username": "MotivacionesF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121079077948072415",
+        "in_reply_to_user_id": "1704323388787879937",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121043825455976501",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nesstx97 @MotivacionesF 😂"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121043821614014464"
+          ]
+        },
+        "author_id": "1704323388787879937",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "733774222305038337",
+              "name": "Lionel Messi"
+            }
+          },
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "733774810828791808",
+              "name": "Jack Grealish"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to sports nutrition, athletic apparel, sports apps, fitness venues",
+              "id": "1557697289971322880",
+              "name": "Sports & Fitness Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "An athlete in the world, like Serena Williams or Lionel Messi",
+              "id": "60",
+              "name": "Athlete"
+            },
+            "entity": {
+              "id": "733774222305038337",
+              "name": "Lionel Messi"
+            }
+          },
+          {
+            "domain": {
+              "description": "An athlete in the world, like Serena Williams or Lionel Messi",
+              "id": "60",
+              "name": "Athlete"
+            },
+            "entity": {
+              "id": "733774810828791808",
+              "name": "Jack Grealish"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "733756536430809088",
+              "name": "Soccer"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "733774222305038337",
+              "name": "Lionel Messi"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "733774810828791808",
+              "name": "Jack Grealish"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Sports",
+              "id": "847900493514891265",
+              "name": "Sports"
+            }
+          }
+        ],
+        "conversation_id": "2121015293572960564",
+        "created_at": "2026-11-13T00:53:49.000Z",
+        "display_text_range": [
+          15,
+          130
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T01:53:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121043825455976501"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "604988212",
+              "start": 0,
+              "username": "MotivacionesF"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/JQZHo0Ms2n",
+              "end": 154,
+              "expanded_url": "https://x.com/nesstx97/status/2121043825455976501/photo/1",
+              "media_key": "3_2121043821614014464",
+              "start": 131,
+              "url": "https://t.co/JQZHo0Ms2n"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121043825455976501",
+        "in_reply_to_user_id": "604988212",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2121043821614014464"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 24,
+          "impression_count": 20690,
+          "like_count": 1464,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 22
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121015293572960564",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MotivacionesF -Grealish:\nLeo, come join us at City; Guardiola yells at us a lot. He won’t do that anymore if you’re here.\n\nMessi: https://t.co/JQZHo0Ms2n"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-17T07:27:26.000Z",
+        "description": "最爱的宝宝妈妈主人老婆猫猫玩偶🥰@dandelion6238 |妹妹@strf_9040c|好闺女@agteshdesu\n玖璋/Lystra she/her omni hrt2024.10.04",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 16,
+                "username": "dandelion6238"
+              },
+              {
+                "end": 45,
+                "start": 34,
+                "username": "strf_9040c"
+              },
+              {
+                "end": 60,
+                "start": 49,
+                "username": "agteshdesu"
+              }
+            ]
+          }
+        },
+        "id": "1692075579850563584",
+        "is_identity_verified": false,
+        "location": "你醒来就彻底忘掉的那个梦里",
+        "most_recent_tweet_id": "2121079077948072415",
+        "name": "璋🏳️‍⚧️",
+        "pinned_tweet_id": "1921501230049677322",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1692075579850563584/1698142604",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060274602710855685/jxZxOqFv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 882,
+          "following_count": 1198,
+          "like_count": 3041,
+          "listed_count": 5,
+          "media_count": 407,
+          "tweet_count": 11930
+        },
+        "url": "",
+        "username": "10Lystra",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-09-20T02:35:57.000Z",
+        "description": "🥼VII Med. Cardiologia Student, UCLA\n\nTu nombre será borrado por el viento helado, un eco inútil en un cosmos de ceniza y desprecio",
+        "id": "1704323388787879937",
+        "is_identity_verified": false,
+        "location": "Palmdale, CA",
+        "most_recent_tweet_id": "2121049715764527423",
+        "name": "nathanael sachs 🤺🇺🇸",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1704323388787879937/1790133079",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2014061032797282308/QyW96E7P_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 122,
+          "following_count": 774,
+          "like_count": 19855,
+          "listed_count": 1,
+          "media_count": 5649,
+          "tweet_count": 12948
+        },
+        "url": "",
+        "username": "nesstx97",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-06-11T01:03:20.000Z",
+        "description": "Todo lo relacionado al mundo del fútbol, frases, noticias, videos y algo más ⚽️ Powered by @rainbetcom",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 102,
+                "start": 91,
+                "username": "rainbetcom"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/motivacionesfg…",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/motivacionesfgram",
+                "start": 0,
+                "url": "https://t.co/lgzkoAGGRh"
+              }
+            ]
+          }
+        },
+        "id": "604988212",
+        "is_identity_verified": true,
+        "location": "motivacionesfoficial@gmail.com",
+        "most_recent_tweet_id": "2121056409437573518",
+        "name": "Motivaciones Fútbol",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/604988212/1686432840",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1605242591334760448/AqWTKgbg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 699813,
+          "following_count": 2,
+          "like_count": 2665,
+          "listed_count": 969,
+          "media_count": 101265,
+          "tweet_count": 148777
+        },
+        "url": "https://t.co/lgzkoAGGRh",
+        "username": "MotivacionesF",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,328 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1692075579850563584",
+    "conversation_id": "2126238417210212673",
+    "created_at": "2026-11-28T06:01:33.000Z",
+    "display_text_range": [
+      21,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T07:01:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126557085559312624"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1932018130731311105",
+          "start": 0,
+          "username": "IkTio85598"
+        },
+        {
+          "end": 20,
+          "id": "1546104577161760768",
+          "start": 12,
+          "username": "R0y0o0u"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126557085559312624",
+    "in_reply_to_user_id": "1932018130731311105",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126238417210212673",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@IkTio85598 @R0y0o0u 鸡。？"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1280,
+        "media_key": "3_2126238408544804864",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYHqkTka4AAF3a6.jpg",
+        "width": 960
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1692075579850563584",
+        "conversation_id": "2126238417210212673",
+        "created_at": "2026-11-28T06:01:33.000Z",
+        "display_text_range": [
+          21,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T07:01:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126557085559312624"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1932018130731311105",
+              "start": 0,
+              "username": "IkTio85598"
+            },
+            {
+              "end": 20,
+              "id": "1546104577161760768",
+              "start": 12,
+              "username": "R0y0o0u"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126557085559312624",
+        "in_reply_to_user_id": "1932018130731311105",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126238417210212673",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@IkTio85598 @R0y0o0u 鸡。？"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126238408544804864"
+          ]
+        },
+        "author_id": "1932018130731311105",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Language Learning",
+              "id": "852226935044194304",
+              "name": "Language learning"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1364632995655610377",
+              "name": "Chinese language learning "
+            }
+          }
+        ],
+        "conversation_id": "2126238417210212673",
+        "created_at": "2026-11-27T08:55:16.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T09:55:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126238417210212673"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/upF1MtW8am",
+              "end": 164,
+              "expanded_url": "https://x.com/IkTio85598/status/2126238417210212673/photo/1",
+              "media_key": "3_2126238408544804864",
+              "start": 141,
+              "url": "https://t.co/upF1MtW8am"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126238417210212673",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2126238408544804864"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4525,
+          "like_count": 61,
+          "quote_count": 1,
+          "reply_count": 20,
+          "retweet_count": 10
+        },
+        "reply_settings": "everyone",
+        "text": "やあ！私は日本出身の中学生です。中国がとても好きで、日中友好です。現在、中国語の学習に挑戦しています。中国の女性が大好きで、胸とお尻が大きいです。日本の女性は胸が小さく、私の先生やコンビニのお姉さんも私に片思いしています、はは😂これが私の自撮りです。友達になってもよろしいですか？ https://t.co/upF1MtW8am"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-17T07:27:26.000Z",
+        "description": "最爱的宝宝妈妈主人老婆猫猫玩偶🥰@dandelion6238 \n好闺女@agteshdesu\n玖璋/Lystra she/her omni",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 16,
+                "username": "dandelion6238"
+              },
+              {
+                "end": 46,
+                "start": 35,
+                "username": "agteshdesu"
+              }
+            ]
+          }
+        },
+        "id": "1692075579850563584",
+        "is_identity_verified": false,
+        "location": "你醒来就彻底忘掉的那个梦里",
+        "most_recent_tweet_id": "2126557085559312624",
+        "name": "璋🏳️‍⚧️",
+        "pinned_tweet_id": "1921501230049677322",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1692075579850563584/1698142604",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060274602710855685/jxZxOqFv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 919,
+          "following_count": 1218,
+          "like_count": 3215,
+          "listed_count": 5,
+          "media_count": 411,
+          "tweet_count": 12472
+        },
+        "url": "",
+        "username": "10Lystra",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-09T10:13:21.000Z",
+        "description": "同等生物 我们急需一些拯救世界的帮助",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/pr80137",
+                "end": 23,
+                "expanded_url": "https://t.me/pr80137",
+                "start": 0,
+                "url": "https://t.co/0CNCNidqtI"
+              }
+            ]
+          }
+        },
+        "id": "1932018130731311105",
+        "is_identity_verified": false,
+        "location": "加入我的频道",
+        "most_recent_tweet_id": "2126367021944463477",
+        "name": "晴天",
+        "pinned_tweet_id": "2121857758937190871",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1932018130731311105/1792731343",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125211156881248256/ArymX58f_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 584,
+          "following_count": 95,
+          "like_count": 1953,
+          "listed_count": 1,
+          "media_count": 105,
+          "tweet_count": 931
+        },
+        "url": "https://t.co/0CNCNidqtI",
+        "username": "IkTio85598",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-07-10T12:11:13.000Z",
+        "description": "我兜不住屎",
+        "id": "1546104577161760768",
+        "is_identity_verified": false,
+        "location": "Suisei",
+        "most_recent_tweet_id": "2126525155463799201",
+        "name": "Ryou",
+        "pinned_tweet_id": "2003518084133585011",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1546104577161760768/1795526259",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124416352777818112/ASrPXJnQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 800,
+          "following_count": 451,
+          "like_count": 7025,
+          "listed_count": 1,
+          "media_count": 104,
+          "tweet_count": 11516
+        },
+        "url": "",
+        "username": "R0y0o0u",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

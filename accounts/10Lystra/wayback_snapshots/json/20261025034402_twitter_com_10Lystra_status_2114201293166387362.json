@@ -1,0 +1,281 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1692075579850563584",
+    "conversation_id": "2114059210178941317",
+    "created_at": "2026-10-25T03:44:02.000Z",
+    "display_text_range": [
+      15,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T04:44:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114201293166387362"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1311608169269923841",
+          "start": 0,
+          "username": "kemonomimiqwq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114201293166387362",
+    "in_reply_to_user_id": "1311608169269923841",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114059210178941317",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@kemonomimiqwq 骚货"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 17450,
+        "height": 720,
+        "media_key": "13_2114059090754469889",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2114059090754469889/img/Cvuf1BN28sblKQEa.jpg",
+        "public_metrics": {
+          "view_count": 9242
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114059090754469889/vid/avc1/480x270/uNuAvxPqFKpOzzaH.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114059090754469889/vid/avc1/640x360/wh9p7TV28vFkAuIg.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114059090754469889/vid/avc1/1280x720/7fln9PHkuTGunQD3.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2114059090754469889/pl/7R8D8NyW1aFe0Kac.m3u8"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1692075579850563584",
+        "conversation_id": "2114059210178941317",
+        "created_at": "2026-10-25T03:44:02.000Z",
+        "display_text_range": [
+          15,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T04:44:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114201293166387362"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1311608169269923841",
+              "start": 0,
+              "username": "kemonomimiqwq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114201293166387362",
+        "in_reply_to_user_id": "1311608169269923841",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114059210178941317",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kemonomimiqwq 骚货"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2114059090754469889"
+          ]
+        },
+        "author_id": "1311608169269923841",
+        "conversation_id": "2114059210178941317",
+        "created_at": "2026-10-24T18:19:27.000Z",
+        "display_text_range": [
+          0,
+          111
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T19:19:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114059210178941317"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/r9xnaHp93I",
+              "end": 135,
+              "expanded_url": "https://x.com/kemonomimiqwq/status/2114059210178941317/video/1",
+              "media_key": "13_2114059090754469889",
+              "start": 112,
+              "url": "https://t.co/r9xnaHp93I"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114059210178941317",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2114059090754469889"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 179,
+          "impression_count": 18224,
+          "like_count": 617,
+          "quote_count": 0,
+          "reply_count": 8,
+          "retweet_count": 32
+        },
+        "reply_settings": "everyone",
+        "text": "我觉得木桶饭从小只要有一点点表现出对性别的不认同就应该完全按照ta的来啊……\n要是反而用社会上的规训去压制什么的 简直就是胡说吧\n好想有一个自己自由安排的青春啊\n正是因为这样子我才会越来越执着于幼态穿搭\n只是终不似少年游了 https://t.co/r9xnaHp93I"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-17T07:27:26.000Z",
+        "description": "最爱的宝宝妈妈主人老婆猫猫玩偶🥰@dandelion6238 |妹妹@strf_9040c|好闺女@agteshdesu\n玖璋/Lystra she/her omni hrt2024.10.04",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 16,
+                "username": "dandelion6238"
+              },
+              {
+                "end": 45,
+                "start": 34,
+                "username": "strf_9040c"
+              },
+              {
+                "end": 60,
+                "start": 49,
+                "username": "agteshdesu"
+              }
+            ]
+          }
+        },
+        "id": "1692075579850563584",
+        "is_identity_verified": false,
+        "location": "你醒来就彻底忘掉的那个梦里",
+        "most_recent_tweet_id": "2114201293166387362",
+        "name": "璋🏳️‍⚧️",
+        "pinned_tweet_id": "1921501230049677322",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1692075579850563584/1698142604",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060274602710855685/jxZxOqFv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 868,
+          "following_count": 1187,
+          "like_count": 2983,
+          "listed_count": 4,
+          "media_count": 403,
+          "tweet_count": 11644
+        },
+        "url": "",
+        "username": "10Lystra",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-10-01T10:05:45.000Z",
+        "description": "希望和善良的大家成为很好的朋友呢",
+        "id": "1311608169269923841",
+        "is_identity_verified": false,
+        "location": "Taiwan",
+        "most_recent_tweet_id": "2114059210178941317",
+        "name": "素桐桐桐",
+        "pinned_tweet_id": "2113571716937158715",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1311608169269923841/1740553468",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2050591608375300096/rN9OcqFJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7540,
+          "following_count": 763,
+          "like_count": 1195,
+          "listed_count": 10,
+          "media_count": 91,
+          "tweet_count": 1148
+        },
+        "url": "",
+        "username": "kemonomimiqwq",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,329 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1692075579850563584",
+    "conversation_id": "2123357442960683310",
+    "created_at": "2026-11-19T11:29:27.000Z",
+    "display_text_range": [
+      9,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T12:29:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123378115984650304"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "921003533218000896",
+          "start": 0,
+          "username": "MoeQike"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123378115984650304",
+    "in_reply_to_user_id": "921003533218000896",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123357442960683310",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@MoeQike 🥲"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1334,
+        "media_key": "3_2123357407992823808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXeuUAKbQAA9NDu.jpg",
+        "width": 750
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2123357408001187840",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXeuUAMa4AAg9xO.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2123357408005394432",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXeuUANbEAAz3ts.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1430,
+        "media_key": "3_2123357408013717504",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXeuUAPaEAADR7K.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1692075579850563584",
+        "conversation_id": "2123357442960683310",
+        "created_at": "2026-11-19T11:29:27.000Z",
+        "display_text_range": [
+          9,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T12:29:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123378115984650304"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "921003533218000896",
+              "start": 0,
+              "username": "MoeQike"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123378115984650304",
+        "in_reply_to_user_id": "921003533218000896",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123357442960683310",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MoeQike 🥲"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123357407992823808",
+            "3_2123357408001187840",
+            "3_2123357408005394432",
+            "3_2123357408013717504"
+          ]
+        },
+        "author_id": "921003533218000896",
+        "conversation_id": "2123357442960683310",
+        "created_at": "2026-11-19T10:07:19.000Z",
+        "display_text_range": [
+          0,
+          91
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T11:07:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123357442960683310"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ZoSNARsqL9",
+              "end": 115,
+              "expanded_url": "https://x.com/MoeQike/status/2123357442960683310/photo/1",
+              "media_key": "3_2123357407992823808",
+              "start": 92,
+              "url": "https://t.co/ZoSNARsqL9"
+            },
+            {
+              "display_url": "pic.x.com/ZoSNARsqL9",
+              "end": 115,
+              "expanded_url": "https://x.com/MoeQike/status/2123357442960683310/photo/2",
+              "media_key": "3_2123357408001187840",
+              "start": 92,
+              "url": "https://t.co/ZoSNARsqL9"
+            },
+            {
+              "display_url": "pic.x.com/ZoSNARsqL9",
+              "end": 115,
+              "expanded_url": "https://x.com/MoeQike/status/2123357442960683310/photo/3",
+              "media_key": "3_2123357408005394432",
+              "start": 92,
+              "url": "https://t.co/ZoSNARsqL9"
+            },
+            {
+              "display_url": "pic.x.com/ZoSNARsqL9",
+              "end": 115,
+              "expanded_url": "https://x.com/MoeQike/status/2123357442960683310/photo/4",
+              "media_key": "3_2123357408013717504",
+              "start": 92,
+              "url": "https://t.co/ZoSNARsqL9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123357442960683310",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123357407992823808"
+          },
+          {
+            "media_key": "3_2123357408001187840"
+          },
+          {
+            "media_key": "3_2123357408005394432"
+          },
+          {
+            "media_key": "3_2123357408013717504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 263,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "太多太多的回忆了\n再见，祝你在那个世界里幸福\n沉没成本越大的那个人，越不愿意放弃\n\n为什么没有单独给我发告别信留下来？\n或许这样我就可以保住你了\n保了你两年多，没保住你任性的这几个月 https://t.co/ZoSNARsqL9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-17T07:27:26.000Z",
+        "description": "最爱的宝宝妈妈主人老婆猫猫玩偶🥰@dandelion6238 |妹妹@strf_9040c|好闺女@agteshdesu\n玖璋/Lystra she/her omni hrt2024.10.04",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 16,
+                "username": "dandelion6238"
+              },
+              {
+                "end": 45,
+                "start": 34,
+                "username": "strf_9040c"
+              },
+              {
+                "end": 60,
+                "start": 49,
+                "username": "agteshdesu"
+              }
+            ]
+          }
+        },
+        "id": "1692075579850563584",
+        "is_identity_verified": false,
+        "location": "你醒来就彻底忘掉的那个梦里",
+        "most_recent_tweet_id": "2123378115984650304",
+        "name": "璋🏳️‍⚧️",
+        "pinned_tweet_id": "1921501230049677322",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1692075579850563584/1698142604",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060274602710855685/jxZxOqFv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 891,
+          "following_count": 1203,
+          "like_count": 3063,
+          "listed_count": 5,
+          "media_count": 408,
+          "tweet_count": 12013
+        },
+        "url": "",
+        "username": "10Lystra",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-10-19T13:22:08.000Z",
+        "description": "INFJ-T | 小透明 | 什么都不知道 | 缺爱 | 渴望陪伴 | 记录日常生活 | 摄影 | 旅行 | 想扩列交朋友，交友大欢迎～\n🫧 人生最温柔的三重境界：不期而遇、不言而喻、不药而愈。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "quq.cat",
+                "end": 23,
+                "expanded_url": "https://quq.cat",
+                "start": 0,
+                "url": "https://t.co/XbChQcGHz3"
+              }
+            ]
+          }
+        },
+        "id": "921003533218000896",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2123357442960683310",
+        "name": "琪可",
+        "pinned_tweet_id": "2121936931185672223",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/921003533218000896/1758037576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117965894748119040/rZ5lxBIu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1785,
+          "following_count": 380,
+          "like_count": 1368,
+          "listed_count": 4,
+          "media_count": 684,
+          "tweet_count": 1612
+        },
+        "url": "https://t.co/XbChQcGHz3",
+        "username": "MoeQike",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

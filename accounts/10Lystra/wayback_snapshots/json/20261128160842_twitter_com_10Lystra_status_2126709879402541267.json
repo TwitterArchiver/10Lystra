@@ -1,0 +1,349 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2126631317836349440"
+      ],
+      "media_source_tweet_id": [
+        "2126631377147981886"
+      ]
+    },
+    "author_id": "1692075579850563584",
+    "conversation_id": "2126709879402541267",
+    "created_at": "2026-11-28T16:08:42.000Z",
+    "display_text_range": [
+      0,
+      70
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T17:08:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126709879402541267"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1889971795677388800",
+          "start": 3,
+          "username": "Acee147_VRC"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/O6PZpyi63P",
+          "end": 70,
+          "expanded_url": "https://x.com/Acee147_VRC/status/2126631377147981886/video/1",
+          "media_key": "13_2126631317836349440",
+          "start": 47,
+          "url": "https://t.co/O6PZpyi63P"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126709879402541267",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2126631317836349440"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 236
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126631377147981886",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Acee147_VRC: 首絞められた時に表情遷移するギミックを暇つぶしで作りました https://t.co/O6PZpyi63P"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 34383,
+        "height": 720,
+        "media_key": "13_2126631317836349440",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2126631317836349440/img/iz7RZJqb2dNDWsmc.jpg",
+        "public_metrics": {
+          "view_count": 55096
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126631317836349440/vid/avc1/480x270/g1QbWhN2Ha96JGt5.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126631317836349440/vid/avc1/640x360/DMNzNkdOWCS61I6H.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126631317836349440/vid/avc1/1280x720/M3L14HzINQRIUeSI.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2126631317836349440/pl/NhHT6o838Aqm1C4r.m3u8?v=cfc"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2126631317836349440"
+          ],
+          "media_source_tweet_id": [
+            "2126631377147981886"
+          ]
+        },
+        "author_id": "1692075579850563584",
+        "conversation_id": "2126709879402541267",
+        "created_at": "2026-11-28T16:08:42.000Z",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T17:08:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126709879402541267"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1889971795677388800",
+              "start": 3,
+              "username": "Acee147_VRC"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/O6PZpyi63P",
+              "end": 70,
+              "expanded_url": "https://x.com/Acee147_VRC/status/2126631377147981886/video/1",
+              "media_key": "13_2126631317836349440",
+              "start": 47,
+              "url": "https://t.co/O6PZpyi63P"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126709879402541267",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2126631317836349440"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 236
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126631377147981886",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Acee147_VRC: 首絞められた時に表情遷移するギミックを暇つぶしで作りました https://t.co/O6PZpyi63P"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2126631317836349440"
+          ]
+        },
+        "author_id": "1889971795677388800",
+        "conversation_id": "2126631377147981886",
+        "created_at": "2026-11-28T10:56:45.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T11:56:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126631377147981886"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/O6PZpyi63P",
+              "end": 53,
+              "expanded_url": "https://x.com/Acee147_VRC/status/2126631377147981886/video/1",
+              "media_key": "13_2126631317836349440",
+              "start": 30,
+              "url": "https://t.co/O6PZpyi63P"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126631377147981886",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2126631317836349440"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 907,
+          "impression_count": 99390,
+          "like_count": 3247,
+          "quote_count": 50,
+          "reply_count": 8,
+          "retweet_count": 236
+        },
+        "reply_settings": "everyone",
+        "text": "首絞められた時に表情遷移するギミックを暇つぶしで作りました https://t.co/O6PZpyi63P"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-17T07:27:26.000Z",
+        "description": "最爱的宝宝妈妈主人老婆猫猫玩偶🥰@dandelion6238 \n好闺女@agteshdesu\n玖璋/Lystra she/her omni",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 16,
+                "username": "dandelion6238"
+              },
+              {
+                "end": 46,
+                "start": 35,
+                "username": "agteshdesu"
+              }
+            ]
+          }
+        },
+        "id": "1692075579850563584",
+        "is_identity_verified": false,
+        "location": "你醒来就彻底忘掉的那个梦里",
+        "most_recent_tweet_id": "2126709879402541267",
+        "name": "璋🏳️‍⚧️",
+        "pinned_tweet_id": "1921501230049677322",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1692075579850563584/1698142604",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060274602710855685/jxZxOqFv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 920,
+          "following_count": 1219,
+          "like_count": 3246,
+          "listed_count": 5,
+          "media_count": 411,
+          "tweet_count": 12518
+        },
+        "url": "",
+        "username": "10Lystra",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-13T09:36:18.000Z",
+        "description": "名前はえーすと読みます\n19歳/眼帯すき、あぶらあげもすき\n毎日おはツイしてる、気軽に絡んでね〜 \n🗝️ @Ac7540161792887\n干し芋とか→ https://t.co/B5LTKXvzAW",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 69,
+                "start": 53,
+                "username": "Ac7540161792887"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "lit.link/acee147",
+                "end": 100,
+                "expanded_url": "https://lit.link/acee147",
+                "start": 77,
+                "url": "https://t.co/B5LTKXvzAW"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/acee147",
+                "end": 23,
+                "expanded_url": "https://lit.link/acee147",
+                "start": 0,
+                "url": "https://t.co/B5LTKXvzAW"
+              }
+            ]
+          }
+        },
+        "id": "1889971795677388800",
+        "is_identity_verified": false,
+        "location": "フレンド気軽に送ってね〜▶︎",
+        "most_recent_tweet_id": "2126684378197848394",
+        "name": "Acee",
+        "pinned_tweet_id": "1998908377985069421",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1889971795677388800/1765069571",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115007927367200768/mTAl0Niv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2580,
+          "following_count": 2023,
+          "like_count": 24165,
+          "listed_count": 11,
+          "media_count": 1041,
+          "tweet_count": 15496
+        },
+        "url": "https://t.co/B5LTKXvzAW",
+        "username": "Acee147_VRC",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

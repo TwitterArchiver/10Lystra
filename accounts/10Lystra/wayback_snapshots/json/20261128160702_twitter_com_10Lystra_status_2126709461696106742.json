@@ -1,0 +1,412 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2126688463353438208"
+      ],
+      "media_source_tweet_id": [
+        "2126692642792919277"
+      ]
+    },
+    "author_id": "1692075579850563584",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2126709461696106742",
+    "created_at": "2026-11-28T16:07:02.000Z",
+    "display_text_range": [
+      0,
+      56
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T17:07:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126709461696106742"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "967961933642006528",
+          "start": 3,
+          "username": "LiangyueX"
+        },
+        {
+          "end": 32,
+          "id": "1722254951358066688",
+          "start": 20,
+          "username": "subrosa1119"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/pOGRutGbzC",
+          "end": 56,
+          "expanded_url": "https://x.com/LiangyueX/status/2126692642792919277/video/1",
+          "media_key": "13_2126688463353438208",
+          "start": 33,
+          "url": "https://t.co/pOGRutGbzC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126709461696106742",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2126688463353438208"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126692642792919277",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @LiangyueX: /戒尺\n\n@subrosa1119 https://t.co/pOGRutGbzC"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 119652,
+        "height": 1920,
+        "media_key": "13_2126688463353438208",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2126688463353438208/img/OMLihJ0Yj-cHOYhK.jpg",
+        "public_metrics": {
+          "view_count": 881
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126688463353438208/vid/avc1/480x852/LS8QHlOHkoJmhnsq.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2126688463353438208/pl/FXqVLYrDZ4W26bWO.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126688463353438208/vid/avc1/320x568/AoWfePIgUO7344ak.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126688463353438208/vid/avc1/1080x1920/4S2KdVPUqXa9da7e.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126688463353438208/vid/avc1/720x1280/1K-BPNnlLgeLwGVa.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2126688463353438208"
+          ],
+          "media_source_tweet_id": [
+            "2126692642792919277"
+          ]
+        },
+        "author_id": "1692075579850563584",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2126709461696106742",
+        "created_at": "2026-11-28T16:07:02.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T17:07:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126709461696106742"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "967961933642006528",
+              "start": 3,
+              "username": "LiangyueX"
+            },
+            {
+              "end": 32,
+              "id": "1722254951358066688",
+              "start": 20,
+              "username": "subrosa1119"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/pOGRutGbzC",
+              "end": 56,
+              "expanded_url": "https://x.com/LiangyueX/status/2126692642792919277/video/1",
+              "media_key": "13_2126688463353438208",
+              "start": 33,
+              "url": "https://t.co/pOGRutGbzC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126709461696106742",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2126688463353438208"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126692642792919277",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @LiangyueX: /戒尺\n\n@subrosa1119 https://t.co/pOGRutGbzC"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2126688463353438208"
+          ]
+        },
+        "author_id": "967961933642006528",
+        "conversation_id": "2126692642792919277",
+        "created_at": "2026-11-28T15:00:12.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T16:00:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126692642792919277"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1722254951358066688",
+              "start": 5,
+              "username": "subrosa1119"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/pOGRutGbzC",
+              "end": 41,
+              "expanded_url": "https://x.com/LiangyueX/status/2126692642792919277/video/1",
+              "media_key": "13_2126688463353438208",
+              "start": 18,
+              "url": "https://t.co/pOGRutGbzC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126692642792919277",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2126688463353438208"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 25,
+          "impression_count": 2139,
+          "like_count": 81,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "/戒尺\n\n@subrosa1119 https://t.co/pOGRutGbzC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-17T07:27:26.000Z",
+        "description": "最爱的宝宝妈妈主人老婆猫猫玩偶🥰@dandelion6238 \n好闺女@agteshdesu\n玖璋/Lystra she/her omni",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 16,
+                "username": "dandelion6238"
+              },
+              {
+                "end": 46,
+                "start": 35,
+                "username": "agteshdesu"
+              }
+            ]
+          }
+        },
+        "id": "1692075579850563584",
+        "is_identity_verified": false,
+        "location": "你醒来就彻底忘掉的那个梦里",
+        "most_recent_tweet_id": "2126709461696106742",
+        "name": "璋🏳️‍⚧️",
+        "pinned_tweet_id": "1921501230049677322",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1692075579850563584/1698142604",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060274602710855685/jxZxOqFv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 920,
+          "following_count": 1219,
+          "like_count": 3245,
+          "listed_count": 5,
+          "media_count": 411,
+          "tweet_count": 12517
+        },
+        "url": "",
+        "username": "10Lystra",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-02-26T03:18:03.000Z",
+        "description": "│月影空间主理人│绳缚表演、摄影、装置、体验、教学│绳缚于形，痕刻于心│\n工作室坐标成都，欢迎私信绳缚体验与合作\n│日常号@hidingthemoon│月影官方号@yueyingshengfu",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 61,
+                "username": "hidingthemoon"
+              },
+              {
+                "end": 96,
+                "start": 81,
+                "username": "yueyingshengfu"
+              }
+            ]
+          }
+        },
+        "id": "967961933642006528",
+        "is_identity_verified": false,
+        "location": "成都",
+        "most_recent_tweet_id": "2126692642792919277",
+        "name": "梁月",
+        "pinned_tweet_id": "2039661816260055450",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082402392214274048/Wdie0zdb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 43859,
+          "following_count": 974,
+          "like_count": 2257,
+          "listed_count": 156,
+          "media_count": 487,
+          "tweet_count": 1785
+        },
+        "url": "",
+        "username": "LiangyueX",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-11-08T14:09:29.000Z",
+        "description": "如果性，如果爱。",
+        "id": "1722254951358066688",
+        "is_identity_verified": false,
+        "location": "成都",
+        "most_recent_tweet_id": "2126208032845774857",
+        "name": "丙丙丙否",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1722254951358066688/1795500703",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109607614392999936/jguguPfO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 440,
+          "following_count": 35,
+          "like_count": 342,
+          "listed_count": 2,
+          "media_count": 12,
+          "tweet_count": 19
+        },
+        "url": "",
+        "username": "subrosa1119",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,342 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1692075579850563584",
+    "conversation_id": "2126642181272375556",
+    "created_at": "2026-11-28T17:31:31.000Z",
+    "display_text_range": [
+      9,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T18:31:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126730721880608894"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1323216034396999681",
+          "start": 0,
+          "username": "ZZSSNNi"
+        },
+        {
+          "end": 23,
+          "id": "1739437517772926976",
+          "start": 9,
+          "username": "Dandelion6238"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126730721880608894",
+    "in_reply_to_user_id": "1323216034396999681",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126642181272375556",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ZZSSNNi @Dandelion6238 噢。。"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 5223,
+        "height": 1440,
+        "media_key": "13_2126642152918953984",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2126642152918953984/img/YCkScXAtJuB8-9ok.jpg",
+        "public_metrics": {
+          "view_count": 8803
+        },
+        "type": "video",
+        "variants": [
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2126642152918953984/pl/IXY20pdeB1VXs_g_.m3u8"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126642152918953984/vid/avc1/320x426/hknetqemAoZjt846.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126642152918953984/vid/avc1/1080x1440/vLoxgC4_-ySKYr7u.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126642152918953984/vid/avc1/480x640/l4eSw-T-lP4C7Xkg.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126642152918953984/vid/avc1/720x960/KvGy7VulPYLD13gM.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1692075579850563584",
+        "conversation_id": "2126642181272375556",
+        "created_at": "2026-11-28T17:31:31.000Z",
+        "display_text_range": [
+          9,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T18:31:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126730721880608894"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1323216034396999681",
+              "start": 0,
+              "username": "ZZSSNNi"
+            },
+            {
+              "end": 23,
+              "id": "1739437517772926976",
+              "start": 9,
+              "username": "Dandelion6238"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126730721880608894",
+        "in_reply_to_user_id": "1323216034396999681",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126642181272375556",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ZZSSNNi @Dandelion6238 噢。。"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2126642152918953984"
+          ]
+        },
+        "author_id": "1323216034396999681",
+        "conversation_id": "2126642181272375556",
+        "created_at": "2026-11-28T11:39:41.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T12:39:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126642181272375556"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/dDX6DP4tA2",
+              "end": 42,
+              "expanded_url": "https://x.com/ZZSSNNi/status/2126642181272375556/video/1",
+              "media_key": "13_2126642152918953984",
+              "start": 19,
+              "url": "https://t.co/dDX6DP4tA2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126642181272375556",
+        "lang": "ko",
+        "media_metadata": [
+          {
+            "media_key": "13_2126642152918953984"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 280,
+          "impression_count": 30683,
+          "like_count": 2316,
+          "quote_count": 46,
+          "reply_count": 0,
+          "retweet_count": 380
+        },
+        "reply_settings": "everyone",
+        "text": "5959 겁먹은거봐 ㅠㅠㅠㅠㅠㅠㅠ https://t.co/dDX6DP4tA2"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-17T07:27:26.000Z",
+        "description": "最爱的宝宝妈妈主人老婆猫猫玩偶🥰@dandelion6238 \n好闺女@agteshdesu\n玖璋/Lystra she/her omni",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 16,
+                "username": "dandelion6238"
+              },
+              {
+                "end": 46,
+                "start": 35,
+                "username": "agteshdesu"
+              }
+            ]
+          }
+        },
+        "id": "1692075579850563584",
+        "is_identity_verified": false,
+        "location": "你醒来就彻底忘掉的那个梦里",
+        "most_recent_tweet_id": "2126730721880608894",
+        "name": "璋🏳️‍⚧️",
+        "pinned_tweet_id": "1921501230049677322",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1692075579850563584/1698142604",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060274602710855685/jxZxOqFv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 920,
+          "following_count": 1219,
+          "like_count": 3250,
+          "listed_count": 5,
+          "media_count": 411,
+          "tweet_count": 12525
+        },
+        "url": "",
+        "username": "10Lystra",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-11-02T10:51:10.000Z",
+        "description": "역마살있는 한국인여성의 중국거주 일상계\n좋아하는거 위주로 아무거나 올립니다\n수익화ㄴㄴ니까 파딱이라 욕하지마세요\n\n유튭: https://t.co/q51sis7rwR",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@mogoomogoo0918",
+                "end": 90,
+                "expanded_url": "https://www.youtube.com/@mogoomogoo0918",
+                "start": 67,
+                "url": "https://t.co/q51sis7rwR"
+              }
+            ]
+          }
+        },
+        "id": "1323216034396999681",
+        "is_identity_verified": false,
+        "location": "중국 어딘가",
+        "most_recent_tweet_id": "2126686871719932209",
+        "name": "모구모구🍄",
+        "pinned_tweet_id": "2126642181272375556",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1323216034396999681/1689496761",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1642158239705092096/toqgIa3j_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7074,
+          "following_count": 1006,
+          "like_count": 56065,
+          "listed_count": 27,
+          "media_count": 5497,
+          "tweet_count": 17161
+        },
+        "url": "",
+        "username": "ZZSSNNi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-26T00:06:59.000Z",
+        "description": "爱人@10Lystra",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 11,
+                "start": 2,
+                "username": "10Lystra"
+              }
+            ]
+          }
+        },
+        "id": "1739437517772926976",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126705841277661562",
+        "name": "尽",
+        "pinned_tweet_id": "1921504892352336027",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1739437517772926976/1758723557",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060275013014441989/90JFoO7y_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 553,
+          "following_count": 959,
+          "like_count": 6769,
+          "listed_count": 1,
+          "media_count": 16,
+          "tweet_count": 1092
+        },
+        "url": "",
+        "username": "Dandelion6238",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1692075579850563584",
+    "conversation_id": "2118719988945264907",
+    "created_at": "2026-11-08T00:20:56.000Z",
+    "display_text_range": [
+      10,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T01:20:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119223610980135097"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2071906059443175425",
+          "start": 0,
+          "username": "Leinaxyy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119223610980135097",
+    "in_reply_to_user_id": "2071906059443175425",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118719988945264907",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Leinaxyy 那很脆了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1692075579850563584",
+        "conversation_id": "2118719988945264907",
+        "created_at": "2026-11-08T00:20:56.000Z",
+        "display_text_range": [
+          10,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T01:20:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119223610980135097"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2071906059443175425",
+              "start": 0,
+              "username": "Leinaxyy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119223610980135097",
+        "in_reply_to_user_id": "2071906059443175425",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118719988945264907",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Leinaxyy 那很脆了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071906059443175425",
+        "conversation_id": "2118719988945264907",
+        "created_at": "2026-11-06T14:59:43.000Z",
+        "display_text_range": [
+          0,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T15:59:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118719988945264907"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2118719988945264907",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 36,
+          "impression_count": 220725,
+          "like_count": 2203,
+          "quote_count": 2,
+          "reply_count": 117,
+          "retweet_count": 26
+        },
+        "reply_settings": "everyone",
+        "text": "我能不能在墙内卖玉米片，然后发真的玉米片过去，脆脆的那种"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-17T07:27:26.000Z",
+        "description": "最爱的宝宝妈妈主人老婆猫猫玩偶🥰@dandelion6238 |妹妹@strf_9040c|好闺女@agteshdesu\n玖璋/Lystra she/her omni hrt2024.10.04",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 16,
+                "username": "dandelion6238"
+              },
+              {
+                "end": 45,
+                "start": 34,
+                "username": "strf_9040c"
+              },
+              {
+                "end": 60,
+                "start": 49,
+                "username": "agteshdesu"
+              }
+            ]
+          }
+        },
+        "id": "1692075579850563584",
+        "is_identity_verified": false,
+        "location": "你醒来就彻底忘掉的那个梦里",
+        "most_recent_tweet_id": "2119223610980135097",
+        "name": "璋🏳️‍⚧️",
+        "pinned_tweet_id": "1921501230049677322",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1692075579850563584/1698142604",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060274602710855685/jxZxOqFv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 874,
+          "following_count": 1194,
+          "like_count": 3020,
+          "listed_count": 4,
+          "media_count": 404,
+          "tweet_count": 11797
+        },
+        "url": "",
+        "username": "10Lystra",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T10:39:23.000Z",
+        "description": "喜欢所有人但只想跟温柔包容的人说话",
+        "id": "2071906059443175425",
+        "is_identity_verified": false,
+        "location": "不知道",
+        "most_recent_tweet_id": "2119131198832463917",
+        "name": "XyuyX",
+        "pinned_tweet_id": "2108184585452556473",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071906059443175425/1788022450",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098062252419244032/_8aXJIey_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 251,
+          "following_count": 140,
+          "like_count": 961,
+          "listed_count": 0,
+          "media_count": 23,
+          "tweet_count": 587
+        },
+        "url": "",
+        "username": "Leinaxyy",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

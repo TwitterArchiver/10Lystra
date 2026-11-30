@@ -1,0 +1,420 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1692075579850563584",
+    "conversation_id": "2125674720226087277",
+    "created_at": "2026-11-26T05:02:10.000Z",
+    "display_text_range": [
+      42,
+      45
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T06:02:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125817365220962368"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1444716723978981380",
+          "start": 0,
+          "username": "EleanorAnatidae"
+        },
+        {
+          "end": 27,
+          "id": "1928032155331887104",
+          "start": 17,
+          "username": "dringsim_"
+        },
+        {
+          "end": 41,
+          "id": "164224930",
+          "start": 28,
+          "username": "MinakoOikawa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125817365220962368",
+    "in_reply_to_user_id": "1444716723978981380",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125678638196752500",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@EleanorAnatidae @dringsim_ @MinakoOikawa 特别爽"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2125678631917953024",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX_tdBIboAAndjO.jpg",
+        "width": 922
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1692075579850563584",
+        "conversation_id": "2125674720226087277",
+        "created_at": "2026-11-26T05:02:10.000Z",
+        "display_text_range": [
+          42,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T06:02:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125817365220962368"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1444716723978981380",
+              "start": 0,
+              "username": "EleanorAnatidae"
+            },
+            {
+              "end": 27,
+              "id": "1928032155331887104",
+              "start": 17,
+              "username": "dringsim_"
+            },
+            {
+              "end": 41,
+              "id": "164224930",
+              "start": 28,
+              "username": "MinakoOikawa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125817365220962368",
+        "in_reply_to_user_id": "1444716723978981380",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125678638196752500",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@EleanorAnatidae @dringsim_ @MinakoOikawa 特别爽"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125678631917953024"
+          ]
+        },
+        "author_id": "1444716723978981380",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2125674720226087277",
+        "created_at": "2026-11-25T19:50:55.000Z",
+        "display_text_range": [
+          14,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T20:50:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125678638196752500"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "164224930",
+              "start": 0,
+              "username": "MinakoOikawa"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ogFna2raQO",
+              "end": 46,
+              "expanded_url": "https://x.com/EleanorAnatidae/status/2125678638196752500/photo/1",
+              "media_key": "3_2125678631917953024",
+              "start": 23,
+              "url": "https://t.co/ogFna2raQO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125678638196752500",
+        "in_reply_to_user_id": "164224930",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125678631917953024"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 559,
+          "like_count": 37,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125675240315572408",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MinakoOikawa “我就喜欢害人” https://t.co/ogFna2raQO"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-17T07:27:26.000Z",
+        "description": "最爱的宝宝妈妈主人老婆猫猫玩偶🥰@dandelion6238 \n好闺女@agteshdesu\n玖璋/Lystra she/her omni",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 16,
+                "username": "dandelion6238"
+              },
+              {
+                "end": 46,
+                "start": 35,
+                "username": "agteshdesu"
+              }
+            ]
+          }
+        },
+        "id": "1692075579850563584",
+        "is_identity_verified": false,
+        "location": "你醒来就彻底忘掉的那个梦里",
+        "most_recent_tweet_id": "2125817365220962368",
+        "name": "璋🏳️‍⚧️",
+        "pinned_tweet_id": "1921501230049677322",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1692075579850563584/1698142604",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060274602710855685/jxZxOqFv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 903,
+          "following_count": 1214,
+          "like_count": 3179,
+          "listed_count": 5,
+          "media_count": 410,
+          "tweet_count": 12351
+        },
+        "url": "",
+        "username": "10Lystra",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-10-03T17:31:37.000Z",
+        "description": "恋人👩‍❤️‍👩🦌@aliciathesika/姐姐🐇@Shirlene_girl /写代码的/一起来给贫困孩子捐赠物资吧❤️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 9,
+                "username": "aliciathesika"
+              },
+              {
+                "end": 41,
+                "start": 27,
+                "username": "Shirlene_girl"
+              }
+            ]
+          }
+        },
+        "id": "1444716723978981380",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125678638196752500",
+        "name": "雪雁",
+        "pinned_tweet_id": "2041053609320964326",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1444716723978981380/1672378905",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2044799701971832832/750oUfl1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4292,
+          "following_count": 1940,
+          "like_count": 37408,
+          "listed_count": 10,
+          "media_count": 103,
+          "tweet_count": 7629
+        },
+        "url": "",
+        "username": "EleanorAnatidae",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-07-08T10:19:29.000Z",
+        "description": "Yet another Dev Rel @Kimi_Moonshot / Prev. SWE @Google / 空手道應酬 /  OIer / Cosplay / My views / HRT since 2022.11.12",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 20,
+                "username": "Kimi_Moonshot"
+              },
+              {
+                "end": 54,
+                "start": 47,
+                "username": "Google"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "shuizilong.com",
+                "end": 23,
+                "expanded_url": "http://www.shuizilong.com/",
+                "start": 0,
+                "url": "https://t.co/jcBGh2Sy3p"
+              }
+            ]
+          }
+        },
+        "id": "164224930",
+        "is_identity_verified": false,
+        "location": "Shanghai, China",
+        "most_recent_tweet_id": "2125816282020974732",
+        "name": "小島みなこ 🏳️‍⚧️",
+        "pinned_tweet_id": "2061913149675290987",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/164224930/1681246278",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1596711607845130240/1y4atMYq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 32281,
+          "following_count": 6475,
+          "like_count": 101059,
+          "listed_count": 159,
+          "media_count": 2891,
+          "tweet_count": 70972
+        },
+        "url": "https://t.co/jcBGh2Sy3p",
+        "username": "MinakoOikawa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-29T10:14:30.000Z",
+        "description": "alt: @dringsim0",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 5,
+                "username": "dringsim0"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "en.wiktionary.org/wiki/Special:R…",
+                "end": 23,
+                "expanded_url": "https://en.wiktionary.org/wiki/Special:Random",
+                "start": 0,
+                "url": "https://t.co/caKsTcJCY6"
+              }
+            ]
+          }
+        },
+        "id": "1928032155331887104",
+        "is_identity_verified": false,
+        "location": "梦乡",
+        "most_recent_tweet_id": "2125807991719166316",
+        "name": "dringsim",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1928032155331887104/1785340091",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2073764970865836032/mFXYhODi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 86,
+          "following_count": 329,
+          "like_count": 9527,
+          "listed_count": 0,
+          "media_count": 9,
+          "tweet_count": 610
+        },
+        "url": "https://t.co/caKsTcJCY6",
+        "username": "dringsim_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1692075579850563584",
+    "conversation_id": "2120321879798071719",
+    "created_at": "2026-11-11T01:54:52.000Z",
+    "display_text_range": [
+      9,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T02:54:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120334411765866525"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2105470749217800192",
+          "start": 0,
+          "username": "gscdrd3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120334411765866525",
+    "in_reply_to_user_id": "2105470749217800192",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120321879798071719",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@gscdrd3 那很痛苦了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2448,
+        "media_key": "3_2120321846004600834",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWzlfCia0AID02A.jpg",
+        "width": 3264
+      },
+      {
+        "height": 4080,
+        "media_key": "3_2120321855810887682",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWzlfnEa4AI7l4w.jpg",
+        "width": 3060
+      },
+      {
+        "height": 4080,
+        "media_key": "3_2120321867735257088",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWzlgTfaUAAwYe6.jpg",
+        "width": 3060
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1692075579850563584",
+        "conversation_id": "2120321879798071719",
+        "created_at": "2026-11-11T01:54:52.000Z",
+        "display_text_range": [
+          9,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T02:54:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120334411765866525"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2105470749217800192",
+              "start": 0,
+              "username": "gscdrd3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120334411765866525",
+        "in_reply_to_user_id": "2105470749217800192",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120321879798071719",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@gscdrd3 那很痛苦了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120321846004600834",
+            "3_2120321855810887682",
+            "3_2120321867735257088"
+          ]
+        },
+        "author_id": "2105470749217800192",
+        "conversation_id": "2120321879798071719",
+        "created_at": "2026-11-11T01:05:04.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T02:05:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120321879798071719"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/sRcsQaRmIt",
+              "end": 41,
+              "expanded_url": "https://x.com/gscdrd3/status/2120321879798071719/photo/1",
+              "media_key": "3_2120321846004600834",
+              "start": 18,
+              "url": "https://t.co/sRcsQaRmIt"
+            },
+            {
+              "display_url": "pic.x.com/sRcsQaRmIt",
+              "end": 41,
+              "expanded_url": "https://x.com/gscdrd3/status/2120321879798071719/photo/1",
+              "media_key": "3_2120321855810887682",
+              "start": 18,
+              "url": "https://t.co/sRcsQaRmIt"
+            },
+            {
+              "display_url": "pic.x.com/sRcsQaRmIt",
+              "end": 41,
+              "expanded_url": "https://x.com/gscdrd3/status/2120321879798071719/photo/1",
+              "media_key": "3_2120321867735257088",
+              "start": 18,
+              "url": "https://t.co/sRcsQaRmIt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120321879798071719",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2120321846004600834"
+          },
+          {
+            "media_key": "3_2120321855810887682"
+          },
+          {
+            "media_key": "3_2120321867735257088"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 287,
+          "like_count": 12,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "尻恁娘一大早上就被急性荨麻疹折磨醒 https://t.co/sRcsQaRmIt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-17T07:27:26.000Z",
+        "description": "最爱的宝宝妈妈主人老婆猫猫玩偶🥰@dandelion6238 |妹妹@strf_9040c|好闺女@agteshdesu\n玖璋/Lystra she/her omni hrt2024.10.04",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 16,
+                "username": "dandelion6238"
+              },
+              {
+                "end": 45,
+                "start": 34,
+                "username": "strf_9040c"
+              },
+              {
+                "end": 60,
+                "start": 49,
+                "username": "agteshdesu"
+              }
+            ]
+          }
+        },
+        "id": "1692075579850563584",
+        "is_identity_verified": false,
+        "location": "你醒来就彻底忘掉的那个梦里",
+        "most_recent_tweet_id": "2120334411765866525",
+        "name": "璋🏳️‍⚧️",
+        "pinned_tweet_id": "1921501230049677322",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1692075579850563584/1698142604",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060274602710855685/jxZxOqFv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 883,
+          "following_count": 1199,
+          "like_count": 3043,
+          "listed_count": 5,
+          "media_count": 406,
+          "tweet_count": 11909
+        },
+        "url": "",
+        "username": "10Lystra",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-01T01:33:04.000Z",
+        "description": "驻马店冲浪里",
+        "id": "2105470749217800192",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120330591547838795",
+        "name": "网调且骚爹",
+        "pinned_tweet_id": "2119618606648688650",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2105470749217800192/1790818590",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117167669103509506/lWfFGaXH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 722,
+          "following_count": 709,
+          "like_count": 703,
+          "listed_count": 2,
+          "media_count": 107,
+          "tweet_count": 856
+        },
+        "url": "",
+        "username": "gscdrd3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

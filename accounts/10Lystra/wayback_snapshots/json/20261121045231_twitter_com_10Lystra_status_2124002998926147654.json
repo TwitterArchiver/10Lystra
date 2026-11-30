@@ -1,0 +1,334 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124002543693156352"
+      ],
+      "media_source_tweet_id": [
+        "2124002569244803373"
+      ]
+    },
+    "author_id": "1692075579850563584",
+    "conversation_id": "2124002998926147654",
+    "created_at": "2026-11-21T04:52:31.000Z",
+    "display_text_range": [
+      0,
+      62
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T05:52:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124002998926147654"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2081202468592230400",
+          "start": 3,
+          "username": "Cazima_1"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/FjY0XXFqjS",
+          "end": 62,
+          "expanded_url": "https://x.com/Cazima_1/status/2124002569244803373/photo/1",
+          "media_key": "3_2124002543693156352",
+          "start": 39,
+          "url": "https://t.co/FjY0XXFqjS"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124002998926147654",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2124002543693156352"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124002569244803373",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Cazima_1: 不懂就问，药商和光速涨价50%的右美贩子哪个更黑 https://t.co/FjY0XXFqjS"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1280,
+        "media_key": "3_2124002543693156352",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXn5D17bUAAfgaj.jpg",
+        "width": 689
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124002543693156352"
+          ],
+          "media_source_tweet_id": [
+            "2124002569244803373"
+          ]
+        },
+        "author_id": "1692075579850563584",
+        "conversation_id": "2124002998926147654",
+        "created_at": "2026-11-21T04:52:31.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T05:52:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124002998926147654"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2081202468592230400",
+              "start": 3,
+              "username": "Cazima_1"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/FjY0XXFqjS",
+              "end": 62,
+              "expanded_url": "https://x.com/Cazima_1/status/2124002569244803373/photo/1",
+              "media_key": "3_2124002543693156352",
+              "start": 39,
+              "url": "https://t.co/FjY0XXFqjS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124002998926147654",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124002543693156352"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124002569244803373",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Cazima_1: 不懂就问，药商和光速涨价50%的右美贩子哪个更黑 https://t.co/FjY0XXFqjS"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124002543693156352"
+          ]
+        },
+        "author_id": "2081202468592230400",
+        "conversation_id": "2124002569244803373",
+        "created_at": "2026-11-21T04:50:49.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T05:50:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124002569244803373"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/FjY0XXFqjS",
+              "end": 48,
+              "expanded_url": "https://x.com/Cazima_1/status/2124002569244803373/photo/1",
+              "media_key": "3_2124002543693156352",
+              "start": 25,
+              "url": "https://t.co/FjY0XXFqjS"
+            },
+            {
+              "display_url": "x.com/10Lystra/statu…",
+              "end": 72,
+              "expanded_url": "https://twitter.com/10Lystra/status/2123995882874110208",
+              "start": 49,
+              "url": "https://t.co/Yh3yu19UFK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124002569244803373",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124002543693156352"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123995882874110208",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "不懂就问，药商和光速涨价50%的右美贩子哪个更黑 https://t.co/FjY0XXFqjS https://t.co/Yh3yu19UFK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-17T07:27:26.000Z",
+        "description": "最爱的宝宝妈妈主人老婆猫猫玩偶🥰@dandelion6238 |妹妹@strf_9040c|好闺女@agteshdesu\n玖璋/Lystra she/her omni hrt2024.10.04",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 16,
+                "username": "dandelion6238"
+              },
+              {
+                "end": 45,
+                "start": 34,
+                "username": "strf_9040c"
+              },
+              {
+                "end": 60,
+                "start": 49,
+                "username": "agteshdesu"
+              }
+            ]
+          }
+        },
+        "id": "1692075579850563584",
+        "is_identity_verified": false,
+        "location": "你醒来就彻底忘掉的那个梦里",
+        "most_recent_tweet_id": "2124002998926147654",
+        "name": "璋🏳️‍⚧️",
+        "pinned_tweet_id": "1921501230049677322",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1692075579850563584/1698142604",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060274602710855685/jxZxOqFv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 892,
+          "following_count": 1202,
+          "like_count": 3065,
+          "listed_count": 5,
+          "media_count": 408,
+          "tweet_count": 12055
+        },
+        "url": "",
+        "username": "10Lystra",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-26T02:20:40.000Z",
+        "description": "推特新人(?) § 似乎不介意任何话题 § 淳朴善良不troll § 好想吃氯硝西泮(?) §🌹 § 头像偷的 @susudust",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 65,
+                "start": 56,
+                "username": "susudust"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/cazima",
+                "end": 23,
+                "expanded_url": "http://t.me/cazima",
+                "start": 0,
+                "url": "https://t.co/BlYv1qelo8"
+              }
+            ]
+          }
+        },
+        "id": "2081202468592230400",
+        "is_identity_verified": false,
+        "location": "?",
+        "most_recent_tweet_id": "2124002569244803373",
+        "name": "Cazima",
+        "pinned_tweet_id": "2082064650498416695",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2081202468592230400/1785169995",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2081204773672595456/w7Zk7rtg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 42,
+          "following_count": 83,
+          "like_count": 1770,
+          "listed_count": 0,
+          "media_count": 11,
+          "tweet_count": 500
+        },
+        "url": "https://t.co/BlYv1qelo8",
+        "username": "Cazima_1",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,278 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1692075579850563584",
+    "conversation_id": "2119280987117097270",
+    "created_at": "2026-11-09T16:05:23.000Z",
+    "display_text_range": [
+      23,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T17:05:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119823675398783117"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2068395886322032640",
+          "start": 0,
+          "username": "Chuak170"
+        },
+        {
+          "end": 22,
+          "id": "1811031675385827328",
+          "start": 10,
+          "username": "yuhbk130504"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119823675398783117",
+    "in_reply_to_user_id": "2068395886322032640",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119635495806459979",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Chuak170 @yuhbk130504 漂亮"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1692075579850563584",
+        "conversation_id": "2119280987117097270",
+        "created_at": "2026-11-09T16:05:23.000Z",
+        "display_text_range": [
+          23,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T17:05:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119823675398783117"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2068395886322032640",
+              "start": 0,
+              "username": "Chuak170"
+            },
+            {
+              "end": 22,
+              "id": "1811031675385827328",
+              "start": 10,
+              "username": "yuhbk130504"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119823675398783117",
+        "in_reply_to_user_id": "2068395886322032640",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119635495806459979",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Chuak170 @yuhbk130504 漂亮"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2068395886322032640",
+        "conversation_id": "2119280987117097270",
+        "created_at": "2026-11-09T03:37:37.000Z",
+        "display_text_range": [
+          13,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T04:37:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119635495806459979"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1811031675385827328",
+              "start": 0,
+              "username": "yuhbk130504"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119635495806459979",
+        "in_reply_to_user_id": "1811031675385827328",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 11486,
+          "like_count": 152,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119280987117097270",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yuhbk130504 攻防转换，轮到我抽他了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-17T07:27:26.000Z",
+        "description": "最爱的宝宝妈妈主人老婆猫猫玩偶🥰@dandelion6238 |妹妹@strf_9040c|好闺女@agteshdesu\n玖璋/Lystra she/her omni hrt2024.10.04",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 16,
+                "username": "dandelion6238"
+              },
+              {
+                "end": 45,
+                "start": 34,
+                "username": "strf_9040c"
+              },
+              {
+                "end": 60,
+                "start": 49,
+                "username": "agteshdesu"
+              }
+            ]
+          }
+        },
+        "id": "1692075579850563584",
+        "is_identity_verified": false,
+        "location": "你醒来就彻底忘掉的那个梦里",
+        "most_recent_tweet_id": "2119823675398783117",
+        "name": "璋🏳️‍⚧️",
+        "pinned_tweet_id": "1921501230049677322",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1692075579850563584/1698142604",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060274602710855685/jxZxOqFv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 884,
+          "following_count": 1200,
+          "like_count": 3036,
+          "listed_count": 5,
+          "media_count": 406,
+          "tweet_count": 11886
+        },
+        "url": "",
+        "username": "10Lystra",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-20T18:10:28.000Z",
+        "description": "骂我的给你妈砍两半有丝分裂去，看我不爽可以上吊或者跳楼",
+        "id": "2068395886322032640",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119649655608992231",
+        "name": "Chuak",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2068395886322032640/1781979402",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2068396229864857600/YFbk9kl-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9,
+          "following_count": 34,
+          "like_count": 2179,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 225
+        },
+        "url": "",
+        "username": "Chuak170",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-10T13:36:23.000Z",
+        "description": "我什么都吃（不吃男m、百合破坏、多奴",
+        "id": "1811031675385827328",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119447352083898434",
+        "name": "有何不可",
+        "pinned_tweet_id": "1875480665954955415",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1811031675385827328/1720620363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1811032035009646594/8B1Wwkb8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4849,
+          "following_count": 110,
+          "like_count": 531,
+          "listed_count": 8,
+          "media_count": 101,
+          "tweet_count": 612
+        },
+        "url": "",
+        "username": "yuhbk130504",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
